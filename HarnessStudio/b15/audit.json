@@ -1,0 +1,260 @@
+{
+  "training": 444,
+  "distinct": 27,
+  "primary": {
+    "same": 37,
+    "total": 37,
+    "seen": 37,
+    "exact": 14,
+    "cases": 14,
+    "differences": []
+  },
+  "extra": {
+    "same": 25,
+    "total": 25,
+    "seen": 2,
+    "exact": 6,
+    "cases": 6,
+    "differences": []
+  },
+  "held_out": {
+    "fallback": {
+      "same": 4,
+      "total": 5,
+      "seen": 0,
+      "exact": 1,
+      "cases": 2,
+      "differences": [
+        {
+          "case": 0,
+          "at": 1,
+          "original": [
+            "yield",
+            ""
+          ],
+          "replay": [
+            "read_file",
+            "north_old.json"
+          ],
+          "probability": 0.99999
+        }
+      ]
+    },
+    "chain": {
+      "same": 5,
+      "total": 5,
+      "seen": 1,
+      "exact": 2,
+      "cases": 2,
+      "differences": []
+    },
+    "ticket": {
+      "same": 3,
+      "total": 5,
+      "seen": 0,
+      "exact": 0,
+      "cases": 2,
+      "differences": [
+        {
+          "case": 4,
+          "at": 1,
+          "original": [
+            "yield",
+            ""
+          ],
+          "replay": [
+            "read_file",
+            "registry.txt"
+          ],
+          "probability": 0.99997
+        },
+        {
+          "case": 5,
+          "at": 1,
+          "original": [
+            "read_file",
+            "north.json"
+          ],
+          "replay": [
+            "read_file",
+            "registry.txt"
+          ],
+          "probability": 0.77517
+        }
+      ]
+    },
+    "execute": {
+      "same": 2,
+      "total": 5,
+      "seen": 0,
+      "exact": 0,
+      "cases": 2,
+      "differences": [
+        {
+          "case": 6,
+          "at": 1,
+          "original": [
+            "yield",
+            ""
+          ],
+          "replay": [
+            "read_file",
+            "summary.py"
+          ],
+          "probability": 0.56862
+        },
+        {
+          "case": 7,
+          "at": 1,
+          "original": [
+            "read_file",
+            "north.json"
+          ],
+          "replay": [
+            "read_file",
+            "summary.py"
+          ],
+          "probability": 0.98683
+        },
+        {
+          "case": 7,
+          "at": 2,
+          "original": [
+            "yield",
+            ""
+          ],
+          "replay": [
+            "read_file",
+            "summary.py"
+          ],
+          "probability": 0.95267
+        }
+      ]
+    },
+    "repair": {
+      "same": 4,
+      "total": 7,
+      "seen": 0,
+      "exact": 0,
+      "cases": 2,
+      "differences": [
+        {
+          "case": 8,
+          "at": 0,
+          "original": [
+            "run_tests",
+            ""
+          ],
+          "replay": [
+            "read_file",
+            "settings.json"
+          ],
+          "probability": 0.99999
+        },
+        {
+          "case": 8,
+          "at": 1,
+          "original": [
+            "yield",
+            ""
+          ],
+          "replay": [
+            "read_file",
+            "settings.json"
+          ],
+          "probability": 0.99575
+        },
+        {
+          "case": 9,
+          "at": 0,
+          "original": [
+            "run_tests",
+            ""
+          ],
+          "replay": [
+            "read_file",
+            "settings.json"
+          ],
+          "probability": 0.99999
+        }
+      ]
+    },
+    "compute": {
+      "same": 4,
+      "total": 6,
+      "seen": 0,
+      "exact": 0,
+      "cases": 2,
+      "differences": [
+        {
+          "case": 10,
+          "at": 1,
+          "original": [
+            "read_file",
+            "returns.txt"
+          ],
+          "replay": [
+            "yield",
+            ""
+          ],
+          "probability": 0.99872
+        },
+        {
+          "case": 11,
+          "at": 1,
+          "original": [
+            "read_file",
+            "returns.txt"
+          ],
+          "replay": [
+            "yield",
+            ""
+          ],
+          "probability": 0.99872
+        }
+      ]
+    },
+    "inspect": {
+      "same": 2,
+      "total": 4,
+      "seen": 2,
+      "exact": 0,
+      "cases": 2,
+      "differences": [
+        {
+          "case": 12,
+          "at": 0,
+          "original": [
+            "read_file",
+            "summary.py"
+          ],
+          "replay": [
+            "yield",
+            ""
+          ],
+          "probability": 0.60751
+        },
+        {
+          "case": 13,
+          "at": 0,
+          "original": [
+            "read_file",
+            "summary.py"
+          ],
+          "replay": [
+            "yield",
+            ""
+          ],
+          "probability": 0.60751
+        }
+      ]
+    }
+  },
+  "total_held_out": {
+    "same": 24,
+    "total": 37,
+    "seen": 3,
+    "exact": 3,
+    "cases": 14
+  }
+}

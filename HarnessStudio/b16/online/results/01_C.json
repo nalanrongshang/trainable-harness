@@ -1,0 +1,191 @@
+{
+  "case": 1,
+  "arm": "C",
+  "family": "route",
+  "question": "搜索记录 QA-282，沿 next 和 active 找到 value，再减去 tax.txt 中的 tax。只答整数。",
+  "expected": "1305",
+  "requests": [
+    {
+      "tokens": 24056,
+      "input": 23980,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24224,
+      "input": 24200,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "1305",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 4.528,
+  "steps": [
+    {
+      "name": "find_text",
+      "target": "QA-282",
+      "result": {
+        "matches": [
+          "events.txt:1 QA-282 next=dispatch.md"
+        ],
+        "summary": "1 处匹配"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "dispatch.md",
+      "result": {
+        "content": "active=lake.txt",
+        "truncated": false,
+        "summary": "读取 15 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "tax.txt",
+      "result": {
+        "content": "tax=18",
+        "truncated": false,
+        "summary": "读取 6 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "lake.txt",
+      "result": {
+        "content": "value=1323",
+        "truncated": false,
+        "summary": "读取 10 字符"
+      },
+      "origin": "model"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "find_text",
+          "QA-282"
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ]
+      ],
+      "picked": [
+        "find_text",
+        "QA-282"
+      ],
+      "scores": [
+        1.4274359098901912e-06,
+        0.8328960882983438,
+        0.16710248426574623
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ],
+        [
+          "read_file",
+          "events.txt"
+        ],
+        [
+          "read_file",
+          "dispatch.md"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "dispatch.md"
+      ],
+      "scores": [
+        9.738286781151637e-06,
+        0.16893382280264993,
+        0.00041901597867590866,
+        0.8306374229318929
+      ]
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ],
+        [
+          "read_file",
+          "lake.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "tax.txt"
+      ],
+      "scores": [
+        2.229520992602371e-06,
+        0.8121639740494093,
+        0.18783379642959802
+      ]
+    },
+    {
+      "at": 3,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0
+      ]
+    },
+    {
+      "at": 4,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0
+      ]
+    }
+  ],
+  "passed": true
+}

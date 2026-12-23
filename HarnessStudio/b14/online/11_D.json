@@ -1,0 +1,50 @@
+{
+  "task": "web",
+  "number": 11,
+  "arm": "D",
+  "question": "联网检索 Python 官方教程，给出官方文档链接。",
+  "expected": "docs.python.org",
+  "answer": "已联网检索，以下是 **Python 官方教程及文档链接**，均来自 Python 官方网站（`docs.python.org`）。\n\n| 文档名称 | 官方链接 |\n|---|---|\n| Python 官方教程（简体中文，推荐） | [点击阅读](https://docs.python.org/zh-cn/3/tutorial/) ([docs.python.org](https://docs.python.org/zh-cn/3/tutorial/?utm_source=openai)) |\n| Python 官方教程（英文原版） | [点击阅读](https://docs.python.org/3/tutorial/) ([docs.python.org](https://docs.python.org/3/tutorial/?utm_source=openai)) |\n| Python 官方文档首页（简体中文） | [点击访问](https://docs.python.org/zh-cn/3/) ([docs.python.org](https://docs.python.org/zh-cn/3/?utm_source=openai)) |\n\n**官方教程主要内容包括：**\n- Python 解释器与基础语法\n- 条件判断与循环控制\n- 函数与数据结构\n- 模块与包\n- 文件读写与输入输出\n- 错误与异常处理\n- 面向对象编程\n- 标准库与虚拟环境\n\n**建议优先阅读中文版官方教程：**\nhttps://docs.python.org/zh-cn/3/tutorial/\n\n该教程免费开放，包含丰富的代码示例，适合具有一定编程基础、希望系统学习 Python 的读者。",
+  "sources": [
+    "https://docs.python.org/zh-cn/3/tutorial/?utm_source=openai",
+    "https://docs.python.org/3/tutorial/?utm_source=openai",
+    "https://docs.python.org/zh-cn/3/?utm_source=openai"
+  ],
+  "error": "",
+  "requests": [
+    {
+      "tokens": 30823,
+      "input": 30476,
+      "output": 347,
+      "reported": "gpt-6.3-astra"
+    }
+  ],
+  "passed": true,
+  "events": [
+    "联网搜索"
+  ],
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "outer": {
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "整理当前任务",
+        "execute",
+        true,
+        9
+      ],
+      [
+        "生成回答",
+        "execute",
+        true,
+        5
+      ]
+    ],
+    "spent": 5
+  },
+  "seconds": 11.05,
+  "steps": [],
+  "decisions": []
+}

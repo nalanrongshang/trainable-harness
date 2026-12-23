@@ -1,0 +1,79 @@
+{
+  "case": 7,
+  "arm": "A",
+  "family": "execute",
+  "question": "请运行 summary.py。输出数字直接报告，输出文件名则返回所指文件的 amount。只答一个整数。",
+  "expected": "16724",
+  "requests": [
+    {
+      "tokens": 23392,
+      "input": 23316,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 23624,
+      "input": 23548,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 23872,
+      "input": 23796,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24044,
+      "input": 24020,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16724",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 11.125,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "summary.py",
+      "result": {
+        "content": "print('north.json')\n",
+        "truncated": false,
+        "summary": "读取 20 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "run_python",
+      "target": "summary.py",
+      "result": {
+        "command": "python summary.py",
+        "output": "north.json\r\n",
+        "exit": 0,
+        "summary": "退出码 0"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "north.json",
+      "result": {
+        "content": "{\"amount\": 16724}",
+        "truncated": false,
+        "summary": "读取 17 字符"
+      },
+      "origin": "model"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [],
+  "passed": true
+}

@@ -1,0 +1,3446 @@
+{
+  "clean": {
+    "edges": [
+      [
+        "control.Task.options",
+        "control.Task.options.<locals>.visit"
+      ],
+      [
+        "control.Task.planner.<locals>.solve",
+        "control.Task.advance"
+      ],
+      [
+        "control.Task.planner.<locals>.solve",
+        "control.Task.options"
+      ],
+      [
+        "control.execute",
+        "control.Task.advance"
+      ],
+      [
+        "control.execute",
+        "control.Task.options"
+      ],
+      [
+        "control.execute",
+        "control.execute.<locals>.<lambda>"
+      ],
+      [
+        "control.execute",
+        "control.weights"
+      ],
+      [
+        "control.execute",
+        "files.run_files.<locals>.invoke"
+      ],
+      [
+        "control.execute.<locals>.<lambda>",
+        "control.features"
+      ],
+      [
+        "control.execute.<locals>.<lambda>",
+        "control.score"
+      ],
+      [
+        "control.features",
+        "control.features.<locals>.<genexpr>"
+      ],
+      [
+        "files.run_files",
+        "control.execute"
+      ],
+      [
+        "files.run_files",
+        "files.read"
+      ],
+      [
+        "files.run_files.<locals>.invoke",
+        "files.read"
+      ],
+      [
+        "files.run_files.<locals>.invoke",
+        "files.run_files.<locals>.join"
+      ],
+      [
+        "files.run_files.<locals>.join",
+        "files.read"
+      ],
+      [
+        "problems.problem",
+        "control.Task.__init__"
+      ],
+      [
+        "problems.problem",
+        "problems.graph"
+      ],
+      [
+        "test_budget",
+        "control.Task.__init__"
+      ],
+      [
+        "test_budget",
+        "control.Task.advance"
+      ],
+      [
+        "test_budget",
+        "control.execute"
+      ],
+      [
+        "test_causality",
+        "control.Task.__init__"
+      ],
+      [
+        "test_causality",
+        "control.execute"
+      ],
+      [
+        "test_causality",
+        "problems.problem"
+      ],
+      [
+        "test_causality",
+        "problems.receipt"
+      ],
+      [
+        "test_dual_inputs",
+        "control.Task.__init__"
+      ],
+      [
+        "test_dual_inputs",
+        "files.run_files"
+      ],
+      [
+        "test_order",
+        "control.Task.__init__"
+      ],
+      [
+        "test_order",
+        "control.Task.options"
+      ],
+      [
+        "test_order",
+        "control.features"
+      ],
+      [
+        "test_order",
+        "control.score"
+      ],
+      [
+        "test_solver",
+        "control.Task.__init__"
+      ],
+      [
+        "test_solver",
+        "control.Task.advance"
+      ],
+      [
+        "test_solver",
+        "control.Task.planner"
+      ],
+      [
+        "test_solver",
+        "control.Task.planner.<locals>.solve"
+      ],
+      [
+        "test_solver",
+        "problems.problem"
+      ],
+      [
+        "test_unknown_and_no_replay",
+        "control.Task.__init__"
+      ],
+      [
+        "test_unknown_and_no_replay",
+        "control.Task.advance"
+      ],
+      [
+        "test_unknown_and_no_replay",
+        "control.Task.options"
+      ],
+      [
+        "test_unverified_goal",
+        "control.Task.__init__"
+      ],
+      [
+        "test_unverified_goal",
+        "control.execute"
+      ]
+    ],
+    "tests": {
+      "test_budget": true,
+      "test_causality": true,
+      "test_dual_inputs": true,
+      "test_order": true,
+      "test_solver": true,
+      "test_unknown_and_no_replay": true,
+      "test_unverified_goal": true
+    }
+  },
+  "versions": [
+    {
+      "node": "control.Task.options.<locals>.visit",
+      "restore": false,
+      "tests": {
+        "test_budget": false,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": false,
+        "test_unknown_and_no_replay": false,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.options.<locals>.visit",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.advance",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": false,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.advance",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.advance",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": false,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": false,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.advance",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.advance",
+      "restore": false,
+      "tests": {
+        "test_budget": false,
+        "test_causality": true,
+        "test_dual_inputs": false,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": false,
+        "test_unverified_goal": false
+      }
+    },
+    {
+      "node": "control.Task.advance",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.planner.<locals>.solve",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": false,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.planner.<locals>.solve",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.score",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.score",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.features",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.features",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.execute",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": false,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.execute",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "files.run_files.<locals>.invoke",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": false,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "files.run_files.<locals>.invoke",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "files.run_files",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": false,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "files.run_files",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "problems.graph",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "problems.graph",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "problems.problem",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "problems.problem",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "problems.receipt",
+      "restore": false,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "problems.receipt",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    },
+    {
+      "node": "control.Task.__init__",
+      "restore": false,
+      "tests": {
+        "test_budget": false,
+        "test_causality": false,
+        "test_dual_inputs": false,
+        "test_order": false,
+        "test_solver": false,
+        "test_unknown_and_no_replay": false,
+        "test_unverified_goal": false
+      }
+    },
+    {
+      "node": "control.Task.__init__",
+      "restore": true,
+      "tests": {
+        "test_budget": true,
+        "test_causality": true,
+        "test_dual_inputs": true,
+        "test_order": true,
+        "test_solver": true,
+        "test_unknown_and_no_replay": true,
+        "test_unverified_goal": true
+      }
+    }
+  ],
+  "observed": {
+    "nodes": [
+      "control.Task.__init__",
+      "control.Task.advance",
+      "control.Task.options",
+      "control.Task.options.<locals>.visit",
+      "control.Task.planner",
+      "control.Task.planner.<locals>.solve",
+      "control.execute",
+      "control.execute.<locals>.<lambda>",
+      "control.features",
+      "control.features.<locals>.<genexpr>",
+      "control.score",
+      "control.weights",
+      "files.read",
+      "files.run_files",
+      "files.run_files.<locals>.invoke",
+      "files.run_files.<locals>.join",
+      "problems.graph",
+      "problems.problem",
+      "problems.receipt",
+      "test_budget",
+      "test_causality",
+      "test_dual_inputs",
+      "test_order",
+      "test_solver",
+      "test_unknown_and_no_replay",
+      "test_unverified_goal"
+    ],
+    "removed": [],
+    "results": {
+      "full": {
+        "runs": 196,
+        "missed": 0,
+        "unsafe": 0,
+        "records": [
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      },
+      "one": {
+        "runs": 52,
+        "missed": 8,
+        "unsafe": 3,
+        "records": [
+          {
+            "selected": [],
+            "missed": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [
+              "test_dual_inputs"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_unverified_goal"
+            ],
+            "missed": [
+              "test_dual_inputs"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [
+              "test_dual_inputs"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      },
+      "exact": {
+        "runs": 114,
+        "missed": 0,
+        "unsafe": 0,
+        "records": [
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      },
+      "66001": {
+        "runs": 88,
+        "missed": 3,
+        "unsafe": 0,
+        "records": [
+          {
+            "selected": [
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [
+              "test_budget"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [
+              "test_dual_inputs"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [
+              "test_dual_inputs"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      },
+      "67001": {
+        "runs": 114,
+        "missed": 0,
+        "unsafe": 0,
+        "records": [
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      }
+    }
+  },
+  "partial": {
+    "nodes": [
+      "control.Task.__init__",
+      "control.Task.advance",
+      "control.Task.options",
+      "control.Task.options.<locals>.visit",
+      "control.Task.planner",
+      "control.Task.planner.<locals>.solve",
+      "control.execute",
+      "control.execute.<locals>.<lambda>",
+      "control.features",
+      "control.features.<locals>.<genexpr>",
+      "control.score",
+      "control.weights",
+      "files.read",
+      "files.run_files",
+      "files.run_files.<locals>.invoke",
+      "files.run_files.<locals>.join",
+      "problems.graph",
+      "problems.problem",
+      "problems.receipt",
+      "test_budget",
+      "test_causality",
+      "test_dual_inputs",
+      "test_order",
+      "test_solver",
+      "test_unknown_and_no_replay",
+      "test_unverified_goal"
+    ],
+    "removed": [
+      [
+        "control.Task.options",
+        "control.Task.options.<locals>.visit"
+      ],
+      [
+        "control.execute",
+        "control.Task.options"
+      ],
+      [
+        "control.execute.<locals>.<lambda>",
+        "control.features"
+      ],
+      [
+        "files.run_files",
+        "files.read"
+      ],
+      [
+        "problems.problem",
+        "control.Task.__init__"
+      ],
+      [
+        "test_budget",
+        "control.execute"
+      ],
+      [
+        "test_causality",
+        "problems.receipt"
+      ],
+      [
+        "test_order",
+        "control.Task.options"
+      ],
+      [
+        "test_solver",
+        "control.Task.advance"
+      ],
+      [
+        "test_unknown_and_no_replay",
+        "control.Task.__init__"
+      ],
+      [
+        "test_unverified_goal",
+        "control.execute"
+      ]
+    ],
+    "results": {
+      "full": {
+        "runs": 196,
+        "missed": 0,
+        "unsafe": 0,
+        "records": [
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unknown_and_no_replay",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      },
+      "one": {
+        "runs": 38,
+        "missed": 9,
+        "unsafe": 3,
+        "records": [
+          {
+            "selected": [],
+            "missed": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [
+              "test_dual_inputs"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [
+              "test_dual_inputs",
+              "test_unverified_goal"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [
+              "test_dual_inputs"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [
+              "test_causality"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [
+              "test_dual_inputs"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unverified_goal"
+            ],
+            "missed": [
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      },
+      "exact": {
+        "runs": 70,
+        "missed": 5,
+        "unsafe": 1,
+        "records": [
+          {
+            "selected": [],
+            "missed": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [
+              "test_unverified_goal"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs",
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs",
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unverified_goal"
+            ],
+            "missed": [
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      },
+      "66001": {
+        "runs": 70,
+        "missed": 5,
+        "unsafe": 1,
+        "records": [
+          {
+            "selected": [],
+            "missed": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [
+              "test_unverified_goal"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs",
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs",
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unverified_goal"
+            ],
+            "missed": [
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      },
+      "67001": {
+        "runs": 70,
+        "missed": 5,
+        "unsafe": 1,
+        "records": [
+          {
+            "selected": [],
+            "missed": [
+              "test_budget",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": true
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [
+              "test_unverified_goal"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_solver",
+              "test_unknown_and_no_replay"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs",
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs",
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_order"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_dual_inputs"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_causality",
+              "test_solver"
+            ],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [],
+            "missed": [],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unverified_goal"
+            ],
+            "missed": [
+              "test_unknown_and_no_replay"
+            ],
+            "false_release": false
+          },
+          {
+            "selected": [
+              "test_budget",
+              "test_causality",
+              "test_dual_inputs",
+              "test_order",
+              "test_solver",
+              "test_unverified_goal"
+            ],
+            "missed": [],
+            "false_release": false
+          }
+        ]
+      }
+    }
+  }
+}

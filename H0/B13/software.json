@@ -1,0 +1,2650 @@
+[
+  {
+    "project": "linear",
+    "mode": "direct",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          8
+        ],
+        21
+      ],
+      [
+        "calculation",
+        "execute",
+        [
+          4
+        ],
+        18
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        12
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        9
+      ]
+    ],
+    "spent": 15,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "direct",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          8
+        ],
+        7
+      ],
+      [
+        "calculation",
+        "execute",
+        [
+          4
+        ],
+        4
+      ]
+    ],
+    "spent": 6
+  },
+  {
+    "project": "linear",
+    "mode": "direct",
+    "budget": 12,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          8
+        ],
+        9
+      ],
+      [
+        "calculation",
+        "execute",
+        [
+          4
+        ],
+        6
+      ]
+    ],
+    "spent": 6
+  },
+  {
+    "project": "linear",
+    "mode": "threshold",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        23
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        22
+      ],
+      [
+        "quantity",
+        "probe",
+        [
+          0
+        ],
+        21
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        18
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        12
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "threshold",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        9
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "linear",
+    "mode": "threshold",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        11
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        10
+      ],
+      [
+        "quantity",
+        "probe",
+        [
+          0
+        ],
+        9
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "probe",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        23
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        22
+      ],
+      [
+        "quantity",
+        "probe",
+        [
+          0
+        ],
+        21
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        18
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        12
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "probe",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        9
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "linear",
+    "mode": "probe",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        11
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        10
+      ],
+      [
+        "quantity",
+        "probe",
+        [
+          0
+        ],
+        9
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "conservative",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          8
+        ],
+        21
+      ],
+      [
+        "calculation",
+        "execute",
+        [
+          4
+        ],
+        18
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        12
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        9
+      ]
+    ],
+    "spent": 15,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "conservative",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          8
+        ],
+        7
+      ],
+      [
+        "calculation",
+        "execute",
+        [
+          4
+        ],
+        4
+      ]
+    ],
+    "spent": 6
+  },
+  {
+    "project": "linear",
+    "mode": "conservative",
+    "budget": 12,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          8
+        ],
+        9
+      ],
+      [
+        "calculation",
+        "execute",
+        [
+          4
+        ],
+        6
+      ]
+    ],
+    "spent": 6
+  },
+  {
+    "project": "linear",
+    "mode": "68001",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        23
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        22
+      ],
+      [
+        "quantity",
+        "probe",
+        [
+          0
+        ],
+        21
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        18
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        12
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "68001",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        9
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "linear",
+    "mode": "68001",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        11
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        10
+      ],
+      [
+        "quantity",
+        "probe",
+        [
+          0
+        ],
+        9
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "69001",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        23
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        22
+      ],
+      [
+        "quantity",
+        "probe",
+        [
+          0
+        ],
+        21
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        18
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        12
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "linear",
+    "mode": "69001",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        9
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "linear",
+    "mode": "69001",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          8
+        ],
+        11
+      ],
+      [
+        "calculation",
+        "probe",
+        [
+          4
+        ],
+        10
+      ],
+      [
+        "quantity",
+        "probe",
+        [
+          0
+        ],
+        9
+      ],
+      [
+        "quantity",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "calculation",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "calculation.py",
+      "quantity.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "direct",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          12
+        ],
+        21
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        18
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        12
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "direct",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          12
+        ],
+        7
+      ]
+    ],
+    "spent": 3
+  },
+  {
+    "project": "join",
+    "mode": "direct",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          12
+        ],
+        9
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "threshold",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        23
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        22
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        19
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        16
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        13
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "threshold",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        9
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "join",
+    "mode": "threshold",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        11
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        10
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        7
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        4
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        1
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "probe",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        23
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        22
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        19
+      ],
+      [
+        "right",
+        "probe",
+        [
+          0
+        ],
+        18
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        12
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "probe",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        9
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "join",
+    "mode": "probe",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        11
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        10
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        7
+      ],
+      [
+        "right",
+        "probe",
+        [
+          0
+        ],
+        6
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "conservative",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          12
+        ],
+        21
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        18
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        12
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "conservative",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          12
+        ],
+        7
+      ]
+    ],
+    "spent": 3
+  },
+  {
+    "project": "join",
+    "mode": "conservative",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          12
+        ],
+        9
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "68001",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        23
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        22
+      ],
+      [
+        "right",
+        "probe",
+        [
+          0
+        ],
+        21
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        18
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        15
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        12
+      ]
+    ],
+    "spent": 12,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "68001",
+    "budget": 10,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        9
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 10,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "68001",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        11
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        10
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        7
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        4
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        1
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "69001",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        23
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        22
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        19
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        16
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        13
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "69001",
+    "budget": 10,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        9
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        3
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        0
+      ]
+    ],
+    "spent": 10,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "join",
+    "mode": "69001",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          12
+        ],
+        11
+      ],
+      [
+        "left",
+        "probe",
+        [
+          0
+        ],
+        10
+      ],
+      [
+        "left",
+        "execute",
+        true,
+        7
+      ],
+      [
+        "right",
+        "execute",
+        true,
+        4
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        1
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "left.py",
+      "right.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "direct",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          4
+        ],
+        15
+      ],
+      [
+        "problems",
+        "execute",
+        [
+          2
+        ],
+        12
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        9
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        3
+      ]
+    ],
+    "spent": 15,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "direct",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          4
+        ],
+        7
+      ],
+      [
+        "problems",
+        "execute",
+        [
+          2
+        ],
+        4
+      ]
+    ],
+    "spent": 6
+  },
+  {
+    "project": "project",
+    "mode": "direct",
+    "budget": 12,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          4
+        ],
+        9
+      ],
+      [
+        "problems",
+        "execute",
+        [
+          2
+        ],
+        6
+      ]
+    ],
+    "spent": 6
+  },
+  {
+    "project": "project",
+    "mode": "threshold",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        17
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        16
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        13
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        10
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        7
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "threshold",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        9
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "project",
+    "mode": "threshold",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        11
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        10
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        7
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        4
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        1
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "probe",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        17
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        16
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        13
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        10
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        7
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "probe",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        9
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "project",
+    "mode": "probe",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        11
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        10
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        7
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        4
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        1
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "conservative",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          4
+        ],
+        15
+      ],
+      [
+        "problems",
+        "execute",
+        [
+          2
+        ],
+        12
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        9
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        6
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        3
+      ]
+    ],
+    "spent": 15,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "conservative",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          4
+        ],
+        7
+      ],
+      [
+        "problems",
+        "execute",
+        [
+          2
+        ],
+        4
+      ]
+    ],
+    "spent": 6
+  },
+  {
+    "project": "project",
+    "mode": "conservative",
+    "budget": 12,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "execute",
+        [
+          4
+        ],
+        9
+      ],
+      [
+        "problems",
+        "execute",
+        [
+          2
+        ],
+        6
+      ]
+    ],
+    "spent": 6
+  },
+  {
+    "project": "project",
+    "mode": "68001",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        17
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        16
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        13
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        10
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        7
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "68001",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        9
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "project",
+    "mode": "68001",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        11
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        10
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        7
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        4
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        1
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "69001",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        17
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        16
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        13
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        10
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        7
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "project",
+    "mode": "69001",
+    "budget": 10,
+    "success": false,
+    "reason": "unreachable",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        9
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        8
+      ]
+    ],
+    "spent": 2
+  },
+  {
+    "project": "project",
+    "mode": "69001",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "entry",
+        "probe",
+        [
+          4
+        ],
+        11
+      ],
+      [
+        "problems",
+        "probe",
+        [
+          2
+        ],
+        10
+      ],
+      [
+        "control",
+        "execute",
+        true,
+        7
+      ],
+      [
+        "problems",
+        "execute",
+        true,
+        4
+      ],
+      [
+        "entry",
+        "execute",
+        true,
+        1
+      ]
+    ],
+    "spent": 11,
+    "members": [
+      "__main__.py",
+      "control.py",
+      "problems.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "direct",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "execute",
+        true,
+        9
+      ]
+    ],
+    "spent": 3,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "direct",
+    "budget": 10,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "execute",
+        true,
+        7
+      ]
+    ],
+    "spent": 3,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "direct",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "execute",
+        true,
+        9
+      ]
+    ],
+    "spent": 3,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "threshold",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        11
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        8
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "threshold",
+    "budget": 10,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        9
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        6
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "threshold",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        11
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        8
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "probe",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        11
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        8
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "probe",
+    "budget": 10,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        9
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        6
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "probe",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        11
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        8
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "conservative",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "execute",
+        true,
+        9
+      ]
+    ],
+    "spent": 3,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "conservative",
+    "budget": 10,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "execute",
+        true,
+        7
+      ]
+    ],
+    "spent": 3,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "conservative",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "execute",
+        true,
+        9
+      ]
+    ],
+    "spent": 3,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "68001",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        11
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        8
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "68001",
+    "budget": 10,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        9
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        6
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "68001",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        11
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        8
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "69001",
+    "budget": null,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        11
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        8
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "69001",
+    "budget": 10,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        9
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        6
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  },
+  {
+    "project": "independent",
+    "mode": "69001",
+    "budget": 12,
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "start",
+        "probe",
+        [
+          0
+        ],
+        11
+      ],
+      [
+        "start",
+        "execute",
+        true,
+        8
+      ]
+    ],
+    "spent": 4,
+    "members": [
+      "__main__.py"
+    ]
+  }
+]

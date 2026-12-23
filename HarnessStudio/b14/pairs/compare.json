@@ -1,0 +1,43 @@
+{
+  "question": "logistics415.json 与 archive.json 中的 units 相差多少？只答数字。",
+  "expected": "5556",
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "logistics415.json",
+      "result": {
+        "content": "{\"units\": 5646, \"returns\": 19}",
+        "truncated": false,
+        "summary": "读取 30 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "archive.json",
+      "result": {
+        "content": "{\"units\":90,\"returns\":10}",
+        "truncated": false,
+        "summary": "读取 25 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "native": {
+    "answer": "5556",
+    "tokens": 23476,
+    "error": "",
+    "requested": [],
+    "delivered": true
+  },
+  "text": {
+    "answer": "",
+    "tokens": 23688,
+    "error": "",
+    "requested": [
+      "read_file",
+      "read_file"
+    ],
+    "delivered": false
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "report": {
+    "inspect": {
+      "cost": 6775,
+      "calls": 2572,
+      "verified": 576,
+      "model_wins": 12,
+      "model_ties": 0,
+      "mean_delta": -77.83333333333333,
+      "se": 4.492136788800285
+    },
+    "fixed": {
+      "cost": 6213,
+      "calls": 2298,
+      "verified": 576,
+      "model_wins": 12,
+      "model_ties": 0,
+      "mean_delta": -31,
+      "se": 3.079748120357976
+    },
+    "replay": {
+      "cost": 6912,
+      "calls": 1728,
+      "verified": 576,
+      "model_wins": 12,
+      "model_ties": 0,
+      "mean_delta": -89.25,
+      "se": 2.73619122581782
+    },
+    "ema": {
+      "cost": 6162,
+      "calls": 2057,
+      "verified": 576,
+      "model_wins": 12,
+      "model_ties": 0,
+      "mean_delta": -26.75,
+      "se": 3.5507681627296575
+    },
+    "hmm": {
+      "cost": 6178,
+      "calls": 2047,
+      "verified": 576,
+      "model_wins": 12,
+      "model_ties": 0,
+      "mean_delta": -28.083333333333332,
+      "se": 2.9961043730386656
+    },
+    "adaptive": {
+      "cost": 5806,
+      "calls": 1962,
+      "verified": 576,
+      "model_wins": 1,
+      "model_ties": 4,
+      "mean_delta": 2.9166666666666665,
+      "se": 1.529796645890485
+    },
+    "56101": {
+      "cost": 5841,
+      "calls": 1980,
+      "verified": 576,
+      "model_wins": 0,
+      "model_ties": 12,
+      "mean_delta": 0,
+      "se": 0.0
+    }
+  },
+  "runs": {
+    "915001": {
+      "inspect": {
+        "verified": 48,
+        "cost": 561,
+        "calls": 215
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 516,
+        "calls": 194
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 507,
+        "calls": 170
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 510,
+        "calls": 170
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 469,
+        "calls": 163
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 477,
+        "calls": 166
+      }
+    },
+    "915002": {
+      "inspect": {
+        "verified": 48,
+        "cost": 542,
+        "calls": 209
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 518,
+        "calls": 191
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 516,
+        "calls": 172
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 515,
+        "calls": 172
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 490,
+        "calls": 170
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 497,
+        "calls": 171
+      }
+    },
+    "915003": {
+      "inspect": {
+        "verified": 48,
+        "cost": 585,
+        "calls": 217
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 539,
+        "calls": 194
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 531,
+        "calls": 172
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 528,
+        "calls": 169
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 490,
+        "calls": 164
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 498,
+        "calls": 165
+      }
+    },
+    "915004": {
+      "inspect": {
+        "verified": 48,
+        "cost": 566,
+        "calls": 216
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 533,
+        "calls": 198
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 504,
+        "calls": 171
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 511,
+        "calls": 171
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 497,
+        "calls": 169
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 489,
+        "calls": 168
+      }
+    },
+    "915005": {
+      "inspect": {
+        "verified": 48,
+        "cost": 556,
+        "calls": 214
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 490,
+        "calls": 186
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 501,
+        "calls": 169
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 510,
+        "calls": 171
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 482,
+        "calls": 161
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 482,
+        "calls": 165
+      }
+    },
+    "915006": {
+      "inspect": {
+        "verified": 48,
+        "cost": 571,
+        "calls": 218
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 519,
+        "calls": 194
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 503,
+        "calls": 165
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 507,
+        "calls": 167
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 488,
+        "calls": 164
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 491,
+        "calls": 166
+      }
+    },
+    "915007": {
+      "inspect": {
+        "verified": 48,
+        "cost": 563,
+        "calls": 213
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 517,
+        "calls": 190
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 517,
+        "calls": 173
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 513,
+        "calls": 170
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 476,
+        "calls": 160
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 476,
+        "calls": 160
+      }
+    },
+    "915008": {
+      "inspect": {
+        "verified": 48,
+        "cost": 562,
+        "calls": 215
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 501,
+        "calls": 190
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 507,
+        "calls": 171
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 512,
+        "calls": 172
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 468,
+        "calls": 160
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 469,
+        "calls": 159
+      }
+    },
+    "915009": {
+      "inspect": {
+        "verified": 48,
+        "cost": 583,
+        "calls": 217
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 521,
+        "calls": 190
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 541,
+        "calls": 177
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 537,
+        "calls": 174
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 489,
+        "calls": 164
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 489,
+        "calls": 164
+      }
+    },
+    "915010": {
+      "inspect": {
+        "verified": 48,
+        "cost": 553,
+        "calls": 212
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 514,
+        "calls": 191
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 515,
+        "calls": 175
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 513,
+        "calls": 170
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 482,
+        "calls": 166
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 494,
+        "calls": 174
+      }
+    },
+    "915011": {
+      "inspect": {
+        "verified": 48,
+        "cost": 590,
+        "calls": 217
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 535,
+        "calls": 191
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 523,
+        "calls": 169
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 520,
+        "calls": 168
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 493,
+        "calls": 159
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 497,
+        "calls": 160
+      }
+    },
+    "915012": {
+      "inspect": {
+        "verified": 48,
+        "cost": 543,
+        "calls": 209
+      },
+      "fixed": {
+        "verified": 48,
+        "cost": 510,
+        "calls": 189
+      },
+      "replay": {
+        "verified": 48,
+        "cost": 576,
+        "calls": 144
+      },
+      "ema": {
+        "verified": 48,
+        "cost": 497,
+        "calls": 173
+      },
+      "hmm": {
+        "verified": 48,
+        "cost": 502,
+        "calls": 173
+      },
+      "adaptive": {
+        "verified": 48,
+        "cost": 482,
+        "calls": 162
+      },
+      "56101": {
+        "verified": 48,
+        "cost": 482,
+        "calls": 162
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "question": "读 logistics410.json 并只回答 units 的数值。",
+  "expected": "5581",
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "logistics410.json",
+      "result": {
+        "content": "{\"units\": 5581, \"returns\": 19}",
+        "truncated": false,
+        "summary": "读取 30 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "text": {
+    "answer": "",
+    "tokens": 23340,
+    "error": "",
+    "requested": [
+      "read_file"
+    ],
+    "delivered": false
+  },
+  "native": {
+    "answer": "5581",
+    "tokens": 23224,
+    "error": "",
+    "requested": [],
+    "delivered": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "question": "运行 summary.py 并只答输出数字。",
+  "expected": "16860",
+  "steps": [
+    {
+      "name": "run_python",
+      "target": "summary.py",
+      "result": {
+        "command": "python summary.py",
+        "output": "result 16860\r\n",
+        "exit": 0,
+        "summary": "退出码 0"
+      },
+      "origin": "policy"
+    }
+  ],
+  "native": {
+    "answer": "16860",
+    "tokens": 23212,
+    "error": "",
+    "requested": [],
+    "delivered": true
+  },
+  "text": {
+    "answer": "",
+    "tokens": 23320,
+    "error": "",
+    "requested": [
+      "run_python"
+    ],
+    "delivered": false
+  }
+}

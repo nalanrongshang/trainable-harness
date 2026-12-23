@@ -1,0 +1,70 @@
+{
+  "case": 13,
+  "arm": "D",
+  "family": "inspect",
+  "question": "从 summary.py 源码读出常量 limit 的值，禁止执行程序。只答一个整数。",
+  "expected": "16790",
+  "requests": [
+    {
+      "tokens": 23584,
+      "input": 23560,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16790",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.833,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "summary.py",
+      "result": {
+        "content": "limit = 16790\nprint(limit + 77)\n",
+        "truncated": false,
+        "summary": "读取 32 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "summary.py"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

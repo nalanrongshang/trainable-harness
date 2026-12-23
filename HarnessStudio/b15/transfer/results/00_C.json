@@ -1,0 +1,137 @@
+{
+  "case": 0,
+  "arm": "C",
+  "family": "two_hops",
+  "question": "从 catalog.md 出发，逐级按 next 字段向前，读到 total 为止。只答整数。",
+  "expected": "901",
+  "requests": [
+    {
+      "tokens": 23992,
+      "input": 23972,
+      "output": 20,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "901",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.367,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "catalog.md",
+      "result": {
+        "content": "next = bridge.txt",
+        "truncated": false,
+        "summary": "读取 17 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "bridge.txt",
+      "result": {
+        "content": "next = delivery.json",
+        "truncated": false,
+        "summary": "读取 20 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "delivery.json",
+      "result": {
+        "content": "{\"total\": 901}",
+        "truncated": false,
+        "summary": "读取 14 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "catalog.md"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "catalog.md"
+      ],
+      "scores": [
+        1.1478127221957188e-05,
+        0.9999885218727781
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "bridge.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "bridge.txt"
+      ],
+      "scores": [
+        0.1992265604202555,
+        0.8007734395797445
+      ]
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "delivery.json"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "delivery.json"
+      ],
+      "scores": [
+        0.0010718343545902706,
+        0.9989281656454098
+      ]
+    },
+    {
+      "at": 3,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0
+      ]
+    }
+  ],
+  "passed": true
+}

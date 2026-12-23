@@ -1,0 +1,42 @@
+{
+  "question": "根据 index.md 指向的明细报告 units，只答数字。",
+  "expected": "5594",
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "index.md",
+      "result": {
+        "content": "本期明细见 logistics411.json\n",
+        "truncated": false,
+        "summary": "读取 24 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "logistics411.json",
+      "result": {
+        "content": "{\"units\": 5594, \"returns\": 19}",
+        "truncated": false,
+        "summary": "读取 30 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "native": {
+    "answer": "5594",
+    "tokens": 23468,
+    "error": "",
+    "requested": [],
+    "delivered": true
+  },
+  "text": {
+    "answer": "",
+    "tokens": 23548,
+    "error": "",
+    "requested": [
+      "read_file"
+    ],
+    "delivered": false
+  }
+}

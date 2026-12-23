@@ -1,0 +1,33 @@
+{
+  "question": "查出 TK-412 的 amount，只答数字。",
+  "expected": "5652",
+  "steps": [
+    {
+      "name": "find_text",
+      "target": "TK-412",
+      "result": {
+        "matches": [
+          "ledger.txt:1 TK-412 | amount=5652"
+        ],
+        "summary": "1 处匹配"
+      },
+      "origin": "policy"
+    }
+  ],
+  "text": {
+    "answer": "",
+    "tokens": 23304,
+    "error": "",
+    "requested": [
+      "find_text"
+    ],
+    "delivered": false
+  },
+  "native": {
+    "answer": "5652",
+    "tokens": 23192,
+    "error": "",
+    "requested": [],
+    "delivered": true
+  }
+}

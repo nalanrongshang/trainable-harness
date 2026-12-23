@@ -1,0 +1,98 @@
+{
+  "joint": {
+    "0": {
+      "short_overrides": 0,
+      "short_count": 16,
+      "both_right": 32,
+      "read_uncertain": 32,
+      "false_alarm": 0,
+      "pairs": 32
+    },
+    "4": {
+      "short_overrides": 0,
+      "short_count": 16,
+      "both_right": 32,
+      "read_uncertain": 32,
+      "false_alarm": 0,
+      "pairs": 32
+    },
+    "12": {
+      "short_overrides": 2,
+      "short_count": 16,
+      "both_right": 32,
+      "read_uncertain": 32,
+      "false_alarm": 0,
+      "pairs": 32
+    },
+    "24": {
+      "short_overrides": 4,
+      "short_count": 16,
+      "both_right": 17,
+      "read_uncertain": 18,
+      "false_alarm": 1,
+      "pairs": 32
+    },
+    "48": {
+      "short_overrides": 2,
+      "short_count": 16,
+      "both_right": 0,
+      "read_uncertain": 12,
+      "false_alarm": 12,
+      "pairs": 32
+    },
+    "tools": {
+      "real": 86,
+      "delay0": 64,
+      "delay4": 64,
+      "delay12": 64
+    }
+  },
+  "split": {
+    "0": {
+      "short_overrides": 0,
+      "short_count": 16,
+      "both_right": 30,
+      "read_uncertain": 30,
+      "false_alarm": 0,
+      "pairs": 32
+    },
+    "4": {
+      "short_overrides": 0,
+      "short_count": 16,
+      "both_right": 32,
+      "read_uncertain": 32,
+      "false_alarm": 0,
+      "pairs": 32
+    },
+    "12": {
+      "short_overrides": 0,
+      "short_count": 16,
+      "both_right": 30,
+      "read_uncertain": 30,
+      "false_alarm": 0,
+      "pairs": 32
+    },
+    "24": {
+      "short_overrides": 0,
+      "short_count": 16,
+      "both_right": 29,
+      "read_uncertain": 29,
+      "false_alarm": 0,
+      "pairs": 32
+    },
+    "48": {
+      "short_overrides": 0,
+      "short_count": 16,
+      "both_right": 24,
+      "read_uncertain": 26,
+      "false_alarm": 2,
+      "pairs": 32
+    },
+    "tools": {
+      "real": 86,
+      "delay0": 60,
+      "delay4": 64,
+      "delay12": 60
+    }
+  }
+}

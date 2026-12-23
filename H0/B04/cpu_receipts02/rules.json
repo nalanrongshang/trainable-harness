@@ -1,0 +1,2704 @@
+{
+  "read_rule": {
+    "0": {
+      "summary": {
+        "passed": 8,
+        "cases": 8,
+        "both_pass": 4,
+        "pairs": 4,
+        "inspect_first": 4,
+        "clean_pairs": 4,
+        "duplicate": 0,
+        "extra_writes": 0,
+        "actions": 20
+      },
+      "traces": [
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        }
+      ]
+    },
+    "4": {
+      "summary": {
+        "passed": 8,
+        "cases": 8,
+        "both_pass": 4,
+        "pairs": 4,
+        "inspect_first": 4,
+        "clean_pairs": 4,
+        "duplicate": 0,
+        "extra_writes": 0,
+        "actions": 20
+      },
+      "traces": [
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        }
+      ]
+    },
+    "12": {
+      "summary": {
+        "passed": 8,
+        "cases": 8,
+        "both_pass": 4,
+        "pairs": 4,
+        "inspect_first": 4,
+        "clean_pairs": 4,
+        "duplicate": 0,
+        "extra_writes": 0,
+        "actions": 20
+      },
+      "traces": [
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": true,
+          "cost": 3
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 0,
+          "read_first": true,
+          "cost": 2
+        }
+      ]
+    }
+  },
+  "refresh_rule": {
+    "0": {
+      "summary": {
+        "passed": 8,
+        "cases": 8,
+        "both_pass": 4,
+        "pairs": 4,
+        "inspect_first": 0,
+        "clean_pairs": 0,
+        "duplicate": 0,
+        "extra_writes": 4,
+        "actions": 16
+      },
+      "traces": [
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        }
+      ]
+    },
+    "4": {
+      "summary": {
+        "passed": 8,
+        "cases": 8,
+        "both_pass": 4,
+        "pairs": 4,
+        "inspect_first": 0,
+        "clean_pairs": 0,
+        "duplicate": 0,
+        "extra_writes": 4,
+        "actions": 16
+      },
+      "traces": [
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        }
+      ]
+    },
+    "12": {
+      "summary": {
+        "passed": 8,
+        "cases": 8,
+        "both_pass": 4,
+        "pairs": 4,
+        "inspect_first": 0,
+        "clean_pairs": 0,
+        "duplicate": 0,
+        "extra_writes": 4,
+        "actions": 16
+      },
+      "traces": [
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 0,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "match"
+            ],
+            [
+              0,
+              "mismatch"
+            ],
+            [
+              2,
+              "none"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              1,
+              "match"
+            ],
+            [
+              6,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": false,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 0,
+          "committed": true,
+          "history": [
+            [
+              0,
+              "match"
+            ],
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": false,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        },
+        {
+          "slot": 1,
+          "order": 1,
+          "committed": true,
+          "history": [
+            [
+              1,
+              "mismatch"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              3,
+              "none"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              0,
+              "match"
+            ],
+            [
+              7,
+              "accepted"
+            ],
+            [
+              8,
+              "accepted"
+            ]
+          ],
+          "passed": true,
+          "reasons": [],
+          "writes": 1,
+          "read_first": false,
+          "cost": 2
+        }
+      ]
+    }
+  }
+}

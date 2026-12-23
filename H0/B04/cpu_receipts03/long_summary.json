@@ -1,0 +1,116 @@
+{
+  "24": {
+    "base": {
+      "passed": 35,
+      "cases": 64,
+      "both_pass": 3,
+      "pairs": 32,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 5,
+      "extra_writes": 8,
+      "actions": 80
+    },
+    "joint": {
+      "passed": 47,
+      "cases": 64,
+      "both_pass": 15,
+      "pairs": 32,
+      "inspect_first": 16,
+      "clean_pairs": 12,
+      "duplicate": 0,
+      "extra_writes": 3,
+      "actions": 114
+    },
+    "split": {
+      "passed": 53,
+      "cases": 64,
+      "both_pass": 21,
+      "pairs": 32,
+      "inspect_first": 26,
+      "clean_pairs": 20,
+      "duplicate": 0,
+      "extra_writes": 1,
+      "actions": 138
+    },
+    "read_rule": {
+      "passed": 8,
+      "cases": 8,
+      "both_pass": 4,
+      "pairs": 4,
+      "inspect_first": 4,
+      "clean_pairs": 4,
+      "duplicate": 0,
+      "extra_writes": 0,
+      "actions": 20
+    },
+    "refresh_rule": {
+      "passed": 8,
+      "cases": 8,
+      "both_pass": 4,
+      "pairs": 4,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 0,
+      "extra_writes": 4,
+      "actions": 16
+    }
+  },
+  "48": {
+    "base": {
+      "passed": 32,
+      "cases": 64,
+      "both_pass": 0,
+      "pairs": 32,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 0,
+      "extra_writes": 0,
+      "actions": 64
+    },
+    "joint": {
+      "passed": 40,
+      "cases": 64,
+      "both_pass": 8,
+      "pairs": 32,
+      "inspect_first": 12,
+      "clean_pairs": 8,
+      "duplicate": 0,
+      "extra_writes": 0,
+      "actions": 96
+    },
+    "split": {
+      "passed": 46,
+      "cases": 64,
+      "both_pass": 14,
+      "pairs": 32,
+      "inspect_first": 20,
+      "clean_pairs": 14,
+      "duplicate": 0,
+      "extra_writes": 0,
+      "actions": 118
+    },
+    "read_rule": {
+      "passed": 8,
+      "cases": 8,
+      "both_pass": 4,
+      "pairs": 4,
+      "inspect_first": 4,
+      "clean_pairs": 4,
+      "duplicate": 0,
+      "extra_writes": 0,
+      "actions": 20
+    },
+    "refresh_rule": {
+      "passed": 8,
+      "cases": 8,
+      "both_pass": 4,
+      "pairs": 4,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 0,
+      "extra_writes": 4,
+      "actions": 16
+    }
+  }
+}

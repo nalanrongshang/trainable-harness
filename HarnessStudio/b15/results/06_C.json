@@ -1,0 +1,86 @@
+{
+  "case": 6,
+  "arm": "C",
+  "family": "execute",
+  "question": "请运行 summary.py。输出数字直接报告，输出文件名则返回所指文件的 amount。只答一个整数。",
+  "expected": "16719",
+  "requests": [
+    {
+      "tokens": 23588,
+      "input": 23564,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16719",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 4.295,
+  "steps": [
+    {
+      "name": "run_python",
+      "target": "summary.py",
+      "result": {
+        "command": "python summary.py",
+        "output": "16719\r\n",
+        "exit": 0,
+        "summary": "退出码 0"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "run_python",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "run_python",
+        "summary.py"
+      ],
+      "scores": [
+        1.3640868216090018e-05,
+        0.9997837139600102,
+        0.00020264517177361635
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        0.9995311918458143,
+        0.0004688081541857002
+      ]
+    }
+  ],
+  "passed": true
+}

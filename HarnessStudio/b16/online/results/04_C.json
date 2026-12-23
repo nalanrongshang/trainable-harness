@@ -1,0 +1,147 @@
+{
+  "case": 4,
+  "arm": "C",
+  "family": "branch",
+  "question": "先读取 dispatch.md，若有 active 就顺着它取 value，否则用其中的 value。最后减掉 tax.txt 的 tax。只答整数。",
+  "expected": "1337",
+  "requests": [
+    {
+      "tokens": 24024,
+      "input": 24000,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "1337",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 1.942,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "dispatch.md",
+      "result": {
+        "content": "active=port.json",
+        "truncated": false,
+        "summary": "读取 16 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "port.json",
+      "result": {
+        "content": "{\"value\": 1355}",
+        "truncated": false,
+        "summary": "读取 15 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "tax.txt",
+      "result": {
+        "content": "tax=18",
+        "truncated": false,
+        "summary": "读取 6 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "dispatch.md"
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "dispatch.md"
+      ],
+      "scores": [
+        1.6799511971114662e-05,
+        0.999315563726265,
+        0.0006676367617638779
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ],
+        [
+          "read_file",
+          "port.json"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "port.json"
+      ],
+      "scores": [
+        0.00016472301361733025,
+        0.022783493087305477,
+        0.9770517838990771
+      ]
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "tax.txt"
+      ],
+      "scores": [
+        0.0007454788922497041,
+        0.9992545211077501
+      ]
+    },
+    {
+      "at": 3,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0
+      ]
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,89 @@
+{
+  "case": 1,
+  "arm": "A",
+  "family": "route",
+  "question": "搜索记录 QA-282，沿 next 和 active 找到 value，再减去 tax.txt 中的 tax。只答整数。",
+  "expected": "1305",
+  "requests": [
+    {
+      "tokens": 23520,
+      "input": 23316,
+      "output": 204,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 23876,
+      "input": 23800,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24096,
+      "input": 24020,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24264,
+      "input": 24240,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "1305",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 10.288,
+  "steps": [
+    {
+      "name": "find_text",
+      "target": "QA-282",
+      "result": {
+        "matches": [
+          "events.txt:1 QA-282 next=dispatch.md"
+        ],
+        "summary": "1 处匹配"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "tax.txt",
+      "result": {
+        "content": "tax=18",
+        "truncated": false,
+        "summary": "读取 6 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "dispatch.md",
+      "result": {
+        "content": "active=lake.txt",
+        "truncated": false,
+        "summary": "读取 15 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "lake.txt",
+      "result": {
+        "content": "value=1323",
+        "truncated": false,
+        "summary": "读取 10 字符"
+      },
+      "origin": "model"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [],
+  "passed": true
+}

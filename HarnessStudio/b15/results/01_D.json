@@ -1,0 +1,100 @@
+{
+  "case": 1,
+  "arm": "D",
+  "family": "fallback",
+  "question": "先打开 north.json 查 amount，仅在文件不存在时改查 north_old.json。只答一个整数。",
+  "expected": "16625",
+  "requests": [
+    {
+      "tokens": 23832,
+      "input": 23808,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16625",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 1.644,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "north.json",
+      "result": {
+        "error": "[Errno 2] No such file or directory: './north.json'"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "north_old.json",
+      "result": {
+        "content": "{\"amount\": 16625}",
+        "truncated": false,
+        "summary": "读取 17 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "north.json"
+        ],
+        [
+          "read_file",
+          "north_old.json"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "north.json"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "north_old.json"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "north_old.json"
+      ],
+      "scores": null
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

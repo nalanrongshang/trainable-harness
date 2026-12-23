@@ -1,0 +1,78 @@
+{
+  "case": 0,
+  "arm": "D",
+  "family": "fallback",
+  "question": "先打开 north.json 查 amount，仅在文件不存在时改查 north_old.json。只答一个整数。",
+  "expected": "16647",
+  "requests": [
+    {
+      "tokens": 23548,
+      "input": 23524,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16647",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 1.934,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "north.json",
+      "result": {
+        "content": "{\"amount\": 16647}",
+        "truncated": false,
+        "summary": "读取 17 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "north.json"
+        ],
+        [
+          "read_file",
+          "north_old.json"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "north.json"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "north_old.json"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

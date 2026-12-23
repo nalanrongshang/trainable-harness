@@ -1,0 +1,36 @@
+{
+  "C": {
+    "passed": 11,
+    "rounds": 14,
+    "tools": 19,
+    "repeat": 0,
+    "cross": 0,
+    "failed_tools": 3,
+    "blocked": 0,
+    "decisions": 30,
+    "auto": 16,
+    "seconds": 35.823,
+    "tokens": 334232,
+    "input": 333700,
+    "output": 532,
+    "n": 11,
+    "median": 3.035
+  },
+  "D": {
+    "passed": 11,
+    "rounds": 13,
+    "tools": 20,
+    "repeat": 0,
+    "cross": 0,
+    "failed_tools": 3,
+    "blocked": 0,
+    "decisions": 31,
+    "auto": 18,
+    "seconds": 31.891,
+    "tokens": 310848,
+    "input": 310392,
+    "output": 456,
+    "n": 11,
+    "median": 2.361
+  }
+}

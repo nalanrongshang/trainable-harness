@@ -1,0 +1,2397 @@
+{
+  "observed": {
+    "alphabetic": {
+      "calls": 159,
+      "blocked": 9,
+      "rows": [
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        }
+      ]
+    },
+    "exact": {
+      "calls": 152,
+      "blocked": 9,
+      "rows": [
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_solver",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unverified_goal",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unverified_goal",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unverified_goal",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unverified_goal",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_unverified_goal",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_unverified_goal",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_dual_inputs",
+            "test_budget",
+            "test_causality",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        }
+      ]
+    },
+    "66001": {
+      "calls": 151,
+      "blocked": 9,
+      "rows": [
+        {
+          "passed": false,
+          "checked": [
+            "test_order",
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_solver",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_order",
+            "test_unverified_goal",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_order",
+            "test_unverified_goal",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_order",
+            "test_unverified_goal",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_order",
+            "test_unverified_goal",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_unverified_goal",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_unverified_goal",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_dual_inputs",
+            "test_budget",
+            "test_causality",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        }
+      ]
+    },
+    "67001": {
+      "calls": 152,
+      "blocked": 9,
+      "rows": [
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal",
+            "test_order"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_solver",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unverified_goal",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unverified_goal",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unverified_goal",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unverified_goal",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_unverified_goal",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_unverified_goal",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_dual_inputs",
+            "test_budget",
+            "test_causality",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        }
+      ]
+    }
+  },
+  "partial": {
+    "alphabetic": {
+      "calls": 159,
+      "blocked": 9,
+      "rows": [
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        }
+      ]
+    },
+    "exact": {
+      "calls": 150,
+      "blocked": 9,
+      "rows": [
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_solver",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_order",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_order",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_budget",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_budget",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_dual_inputs",
+            "test_budget",
+            "test_causality",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unverified_goal",
+            "test_unknown_and_no_replay"
+          ]
+        }
+      ]
+    },
+    "66001": {
+      "calls": 150,
+      "blocked": 9,
+      "rows": [
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_solver",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_order",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_order",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_budget",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_budget",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_dual_inputs",
+            "test_budget",
+            "test_causality",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unverified_goal",
+            "test_unknown_and_no_replay"
+          ]
+        }
+      ]
+    },
+    "67001": {
+      "calls": 150,
+      "blocked": 9,
+      "rows": [
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_order",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_solver"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_solver",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_budget",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_order",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_order",
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_budget",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_dual_inputs",
+            "test_budget",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_dual_inputs"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_dual_inputs",
+            "test_budget",
+            "test_causality",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_causality",
+            "test_solver",
+            "test_budget",
+            "test_dual_inputs",
+            "test_order",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unknown_and_no_replay",
+            "test_unverified_goal"
+          ]
+        },
+        {
+          "passed": false,
+          "checked": [
+            "test_budget"
+          ]
+        },
+        {
+          "passed": true,
+          "checked": [
+            "test_budget",
+            "test_causality",
+            "test_dual_inputs",
+            "test_order",
+            "test_solver",
+            "test_unverified_goal",
+            "test_unknown_and_no_replay"
+          ]
+        }
+      ]
+    }
+  }
+}

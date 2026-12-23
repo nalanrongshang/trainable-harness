@@ -1,0 +1,40 @@
+{
+  "question": "先读 old.md。如缺失，读 index.md 并只答它引用的文件名。",
+  "expected": "logistics414.json",
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "old.md",
+      "result": {
+        "error": "[Errno 2] No such file or directory: './old.md'"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "index.md",
+      "result": {
+        "content": "本期明细见 logistics414.json\n",
+        "truncated": false,
+        "summary": "读取 24 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "text": {
+    "answer": "",
+    "tokens": 23596,
+    "error": "",
+    "requested": [
+      "read_file"
+    ],
+    "delivered": false
+  },
+  "native": {
+    "answer": "logistics414.json",
+    "tokens": 23524,
+    "error": "",
+    "requested": [],
+    "delivered": true
+  }
+}

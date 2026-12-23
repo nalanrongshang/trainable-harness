@@ -1,0 +1,126 @@
+{
+  "case": 1,
+  "arm": "D",
+  "family": "two_hops",
+  "question": "从 catalog.md 出发，逐级按 next 字段向前，读到 total 为止。只答整数。",
+  "expected": "932",
+  "requests": [
+    {
+      "tokens": 24000,
+      "input": 23980,
+      "output": 20,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "932",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.399,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "catalog.md",
+      "result": {
+        "content": "next = bridge.txt",
+        "truncated": false,
+        "summary": "读取 17 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "bridge.txt",
+      "result": {
+        "content": "next = register.txt",
+        "truncated": false,
+        "summary": "读取 19 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "register.txt",
+      "result": {
+        "content": "XZ-531 total=932",
+        "truncated": false,
+        "summary": "读取 16 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "catalog.md"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "catalog.md"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "bridge.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "bridge.txt"
+      ],
+      "scores": null
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "register.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "register.txt"
+      ],
+      "scores": null
+    },
+    {
+      "at": 3,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

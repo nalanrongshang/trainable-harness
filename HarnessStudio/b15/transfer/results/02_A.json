@@ -1,0 +1,86 @@
+{
+  "case": 2,
+  "arm": "A",
+  "family": "conditional_run",
+  "question": "请执行 summary.py，依照它输出的路径读取 total，再减掉 base.txt 的 deduction。只答整数。",
+  "expected": "926",
+  "requests": [
+    {
+      "tokens": 23512,
+      "input": 23312,
+      "output": 200,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 23880,
+      "input": 23804,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24036,
+      "input": 23960,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24200,
+      "input": 24180,
+      "output": 20,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "926",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 11.472,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "summary.py",
+      "result": {
+        "content": "print('delivery.json')\n",
+        "truncated": false,
+        "summary": "读取 23 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "base.txt",
+      "result": {
+        "content": "deduction=37",
+        "truncated": false,
+        "summary": "读取 12 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "run_python",
+      "target": "summary.py",
+      "result": {
+        "error": "'test_config.py'"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "delivery.json",
+      "result": {
+        "content": "{\"total\": 963}",
+        "truncated": false,
+        "summary": "读取 14 字符"
+      },
+      "origin": "model"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [],
+  "passed": false
+}

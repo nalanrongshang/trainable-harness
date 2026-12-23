@@ -1,0 +1,226 @@
+{
+  "report": {
+    "large_normal": {
+      "threshold": {
+        "success": 1441,
+        "spent": 37601,
+        "calls": 12943,
+        "queries": 2666,
+        "discovered": 2561,
+        "blocked": 928,
+        "recovered": 192,
+        "delta": [
+          2.5634765625,
+          1.827797022806957,
+          3.299156102193043
+        ]
+      },
+      "conservative": {
+        "success": 1507,
+        "spent": 38534,
+        "calls": 12394,
+        "queries": 1332,
+        "discovered": 2118,
+        "blocked": 1491,
+        "recovered": 338,
+        "delta": [
+          0.9521484375,
+          0.24776829659400557,
+          1.6565285784059944
+        ]
+      },
+      "no_probe": {
+        "success": 1472,
+        "spent": 42151,
+        "calls": 12866,
+        "queries": 0,
+        "discovered": 1681,
+        "blocked": 1681,
+        "recovered": 272,
+        "delta": [
+          1.806640625,
+          1.2430943611166558,
+          2.370186888883344
+        ]
+      },
+      "shared": {
+        "success": 1464,
+        "spent": 41123,
+        "calls": 13623,
+        "queries": 1504,
+        "discovered": 1711,
+        "blocked": 830,
+        "recovered": 165,
+        "delta": [
+          2.001953125,
+          1.4269500437648603,
+          2.5769562062351397
+        ]
+      },
+      "68001": {
+        "success": 1546,
+        "spent": 43196,
+        "calls": 14693,
+        "queries": 2503,
+        "discovered": 1933,
+        "blocked": 778,
+        "recovered": 92,
+        "delta": [
+          0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "large_under": {
+      "threshold": {
+        "success": 1373,
+        "spent": 37791,
+        "calls": 11449,
+        "queries": 288,
+        "discovered": 2494,
+        "blocked": 2274,
+        "recovered": 433,
+        "delta": [
+          3.6376953125,
+          2.8726054700687618,
+          4.402785154931238
+        ]
+      },
+      "conservative": {
+        "success": 1483,
+        "spent": 38928,
+        "calls": 12460,
+        "queries": 1376,
+        "discovered": 2265,
+        "blocked": 1628,
+        "recovered": 377,
+        "delta": [
+          0.9521484375,
+          0.22221920665083905,
+          1.682077668349161
+        ]
+      },
+      "no_probe": {
+        "success": 1452,
+        "spent": 42222,
+        "calls": 12886,
+        "queries": 0,
+        "discovered": 1883,
+        "blocked": 1883,
+        "recovered": 341,
+        "delta": [
+          1.708984375,
+          1.2284909995084023,
+          2.1894777504915974
+        ]
+      },
+      "shared": {
+        "success": 1464,
+        "spent": 42076,
+        "calls": 12972,
+        "queries": 133,
+        "discovered": 1891,
+        "blocked": 1790,
+        "recovered": 337,
+        "delta": [
+          1.416015625,
+          0.9640767090710296,
+          1.8679545409289704
+        ]
+      },
+      "68001": {
+        "success": 1522,
+        "spent": 43075,
+        "calls": 14184,
+        "queries": 1669,
+        "discovered": 2009,
+        "blocked": 1272,
+        "recovered": 226,
+        "delta": [
+          0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "large_public": {
+      "threshold": {
+        "success": 1690,
+        "spent": 33016,
+        "calls": 9739,
+        "queries": 0,
+        "discovered": 0,
+        "blocked": 0,
+        "recovered": 0,
+        "delta": [
+          0.1220703125,
+          -0.3344449225323526,
+          0.5785855475323526
+        ]
+      },
+      "conservative": {
+        "success": 1690,
+        "spent": 33016,
+        "calls": 9739,
+        "queries": 0,
+        "discovered": 0,
+        "blocked": 0,
+        "recovered": 0,
+        "delta": [
+          0.1220703125,
+          -0.3344449225323526,
+          0.5785855475323526
+        ]
+      },
+      "no_probe": {
+        "success": 1695,
+        "spent": 37124,
+        "calls": 11272,
+        "queries": 0,
+        "discovered": 0,
+        "blocked": 0,
+        "recovered": 0,
+        "delta": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "shared": {
+        "success": 1695,
+        "spent": 37124,
+        "calls": 11272,
+        "queries": 0,
+        "discovered": 0,
+        "blocked": 0,
+        "recovered": 0,
+        "delta": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "68001": {
+        "success": 1695,
+        "spent": 37124,
+        "calls": 11272,
+        "queries": 0,
+        "discovered": 0,
+        "blocked": 0,
+        "recovered": 0,
+        "delta": [
+          0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "weights": {
+    "68001.json": "10d1fc1deec4fac43500492e7339fef359decee8d6c48b725764a6561b69fec1",
+    "68002.json": "5f7b549d5424240877a6d839cdbe100f9c0b470da195bccade067d5c24d6fb0f",
+    "68003.json": "cc2059ef5cdd581aecb482145ee9732c99516374136620202e4554ef9ee984f9",
+    "68004.json": "1c519290dc5cfa65909becc4d2c69693250e3f62d1ef01d70b55d728c1220a33"
+  }
+}

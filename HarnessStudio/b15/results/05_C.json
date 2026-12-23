@@ -1,0 +1,112 @@
+{
+  "case": 5,
+  "arm": "C",
+  "family": "ticket",
+  "question": "在项目里定位记录 QL-706，如果指向另一个文件就继续查，求最终 amount。只答一个整数。",
+  "expected": "16702",
+  "requests": [
+    {
+      "tokens": 23804,
+      "input": 23780,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16702",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.156,
+  "steps": [
+    {
+      "name": "find_text",
+      "target": "QL-706",
+      "result": {
+        "matches": [
+          "registry.txt:1 QL-706 details=north.json"
+        ],
+        "summary": "1 处匹配"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "north.json",
+      "result": {
+        "content": "{\"amount\": 16702}",
+        "truncated": false,
+        "summary": "读取 17 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "find_text",
+          "QL-706"
+        ]
+      ],
+      "picked": [
+        "find_text",
+        "QL-706"
+      ],
+      "scores": [
+        5.3642931979772984e-05,
+        0.9999463570680203
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "registry.txt"
+        ],
+        [
+          "read_file",
+          "north.json"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "north.json"
+      ],
+      "scores": [
+        0.006480745035731902,
+        5.557510368228454e-05,
+        0.9934636798605858
+      ]
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0
+      ]
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,16 @@
+{"seed": 57001, "step": 400, "loss": 0.0012747893342748284, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57001, "step": 800, "loss": 0.0012430711649358273, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57001, "step": 1200, "loss": 0.0009293940383940935, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57001, "step": 1600, "loss": 0.0010061576031148434, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57002, "step": 400, "loss": 0.0012647092808037996, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57002, "step": 800, "loss": 0.0011550484923645854, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57002, "step": 1200, "loss": 0.0011200488079339266, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57002, "step": 1600, "loss": 0.0009567266097292304, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57003, "step": 400, "loss": 0.0012890255311504006, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57003, "step": 800, "loss": 0.0010333850514143705, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57003, "step": 1200, "loss": 0.000976436713244766, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57003, "step": 1600, "loss": 0.0010107809212058783, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57004, "step": 400, "loss": 0.001149236224591732, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57004, "step": 800, "loss": 0.0011305168736726046, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57004, "step": 1200, "loss": 0.0009765694849193096, "device": "AMD Radeon RX 6750 GRE 10GB"}
+{"seed": 57004, "step": 1600, "loss": 0.0010329365031793714, "device": "AMD Radeon RX 6750 GRE 10GB"}

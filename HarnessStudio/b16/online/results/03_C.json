@@ -1,0 +1,228 @@
+{
+  "case": 3,
+  "arm": "C",
+  "family": "run_merge",
+  "question": "运行 summary.py，依据输出定位对应的 value，减去 tax.txt 的 tax。只答整数。",
+  "expected": "1339",
+  "requests": [
+    {
+      "tokens": 23356,
+      "input": 23300,
+      "output": 56,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 23788,
+      "input": 23588,
+      "output": 200,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24152,
+      "input": 24076,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24568,
+      "input": 24544,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "1339",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 12.822,
+  "steps": [
+    {
+      "name": "list_files",
+      "target": "",
+      "result": {
+        "files": [
+          "disabled.json",
+          "dispatch.md",
+          "events.txt",
+          "lake.txt",
+          "port.json",
+          "summary.py",
+          "tax.txt",
+          "test_config.py"
+        ],
+        "summary": "列出 8 个文件"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "summary.py",
+      "result": {
+        "content": "print('lake.txt')\n",
+        "truncated": false,
+        "summary": "读取 18 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "tax.txt",
+      "result": {
+        "content": "tax=18",
+        "truncated": false,
+        "summary": "读取 6 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "run_python",
+      "target": "summary.py",
+      "result": {
+        "command": "python summary.py",
+        "output": "lake.txt\r\n",
+        "exit": 0,
+        "summary": "退出码 0"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "lake.txt",
+      "result": {
+        "content": "value=1357",
+        "truncated": false,
+        "summary": "读取 10 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "run_python",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        2.133871655711091e-07,
+        0.9872980140174306,
+        0.012693292282614685,
+        8.480312789372957e-06
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "run_python",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.3192004261739328e-08,
+        0.9853684884181999,
+        0.014602198504677897,
+        2.9299885118016256e-05
+      ]
+    },
+    {
+      "at": 3,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "run_python",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0464920141519432e-06,
+        0.9999989535079858
+      ]
+    },
+    {
+      "at": 4,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "lake.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "lake.txt"
+      ],
+      "scores": [
+        5.001178195424926e-05,
+        0.9999499882180458
+      ]
+    },
+    {
+      "at": 5,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0
+      ]
+    }
+  ],
+  "passed": true
+}

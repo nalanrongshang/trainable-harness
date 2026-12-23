@@ -1,0 +1,33 @@
+{
+  "device": "AMD Radeon RX 6750 GRE 10GB",
+  "seeds": [
+    {
+      "seed": 55001,
+      "validation_errors": 0,
+      "total": 65536,
+      "sha256": "82ee804dd4d1cdaa2122a8ff19a938ba701d144861acb07f937508ab8da53189"
+    },
+    {
+      "seed": 55002,
+      "validation_errors": 0,
+      "total": 65536,
+      "sha256": "b12012f5db5120029b197f34b57f3cde0230604520cd8f46c2128f38508c482e"
+    },
+    {
+      "seed": 55003,
+      "validation_errors": 0,
+      "total": 65536,
+      "sha256": "2ff663619718ef5ccf444442eecffd007de3c1546d7fd70b4ce3d5df5d13415b"
+    },
+    {
+      "seed": 55004,
+      "validation_errors": 0,
+      "total": 65536,
+      "sha256": "42420108a1e92e4a86b25fcf5f0a8dae8df2a3d75aefadb5618869f958993207"
+    }
+  ],
+  "batch": 4096,
+  "length": 16,
+  "width": 64,
+  "steps": 700
+}

@@ -1,0 +1,2838 @@
+{
+  "weights": {
+    "62001": "3af2ecdf10b7efbf80ba8792d6c620a0b6a9376c2abca0457ed4a33f1d8dc59e",
+    "62002": "8fd70d0001a6d62077f4c432170eab4fa90201c23530d8e68bf715e8b8212a50",
+    "62003": "6fadfe6b5670eda6fdecc4dd6c007bc45f7afa5fe7b61d0001aa8e8b66d7d220"
+  },
+  "seed_start": 1530100,
+  "batches": 8,
+  "group": "disk",
+  "data": {
+    "fixed": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 13,
+            "late": 6,
+            "calls": 76,
+            "spent": 137,
+            "recovered": 8,
+            "empty": 0,
+            "ns": 867100
+          },
+          {
+            "passed": 9,
+            "late": 3,
+            "calls": 87,
+            "spent": 167,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 779400
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 80,
+            "spent": 140,
+            "recovered": 8,
+            "empty": 0,
+            "ns": 820600
+          },
+          {
+            "passed": 8,
+            "late": 5,
+            "calls": 63,
+            "spent": 115,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 775400
+          },
+          {
+            "passed": 4,
+            "late": 2,
+            "calls": 72,
+            "spent": 134,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 786400
+          },
+          {
+            "passed": 6,
+            "late": 2,
+            "calls": 62,
+            "spent": 118,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 859200
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 91,
+            "spent": 168,
+            "recovered": 8,
+            "empty": 0,
+            "ns": 778500
+          },
+          {
+            "passed": 10,
+            "late": 3,
+            "calls": 75,
+            "spent": 146,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 698300
+          }
+        ],
+        "local": [
+          {
+            "passed": 8,
+            "late": 1,
+            "calls": 67,
+            "spent": 119,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 841000
+          },
+          {
+            "passed": 14,
+            "late": 8,
+            "calls": 85,
+            "spent": 163,
+            "recovered": 10,
+            "empty": 0,
+            "ns": 750400
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 81,
+            "spent": 140,
+            "recovered": 9,
+            "empty": 0,
+            "ns": 756800
+          },
+          {
+            "passed": 8,
+            "late": 5,
+            "calls": 65,
+            "spent": 115,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 876600
+          },
+          {
+            "passed": 2,
+            "late": 0,
+            "calls": 63,
+            "spent": 117,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 781300
+          },
+          {
+            "passed": 6,
+            "late": 2,
+            "calls": 62,
+            "spent": 116,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 904100
+          },
+          {
+            "passed": 7,
+            "late": 1,
+            "calls": 78,
+            "spent": 149,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 852500
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 74,
+            "spent": 145,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 759700
+          }
+        ],
+        "global": [
+          {
+            "passed": 10,
+            "late": 3,
+            "calls": 76,
+            "spent": 137,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 747000
+          },
+          {
+            "passed": 17,
+            "late": 11,
+            "calls": 87,
+            "spent": 166,
+            "recovered": 8,
+            "empty": 0,
+            "ns": 829000
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 82,
+            "spent": 144,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 747100
+          },
+          {
+            "passed": 7,
+            "late": 4,
+            "calls": 66,
+            "spent": 119,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 776800
+          },
+          {
+            "passed": 8,
+            "late": 6,
+            "calls": 75,
+            "spent": 136,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 823400
+          },
+          {
+            "passed": 6,
+            "late": 2,
+            "calls": 69,
+            "spent": 130,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 761100
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 86,
+            "spent": 159,
+            "recovered": 8,
+            "empty": 0,
+            "ns": 880800
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 78,
+            "spent": 153,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 713900
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 8,
+            "late": 4,
+            "calls": 73,
+            "spent": 132,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 786400
+          },
+          {
+            "passed": 19,
+            "late": 11,
+            "calls": 86,
+            "spent": 165,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 949700
+          },
+          {
+            "passed": 8,
+            "late": 5,
+            "calls": 73,
+            "spent": 128,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 797000
+          },
+          {
+            "passed": 11,
+            "late": 6,
+            "calls": 68,
+            "spent": 123,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 774600
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 73,
+            "spent": 136,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 815000
+          },
+          {
+            "passed": 2,
+            "late": 1,
+            "calls": 71,
+            "spent": 136,
+            "recovered": 0,
+            "empty": 1,
+            "ns": 788000
+          },
+          {
+            "passed": 10,
+            "late": 5,
+            "calls": 79,
+            "spent": 143,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 790900
+          },
+          {
+            "passed": 7,
+            "late": 1,
+            "calls": 73,
+            "spent": 142,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 856500
+          }
+        ]
+      },
+      "totals": {
+        "passed": 297,
+        "late": 136,
+        "calls": 2396,
+        "spent": 4438,
+        "recovered": 158,
+        "empty": 16,
+        "ns": 25724500
+      },
+      "delta_pp": [
+        7.161458333333333,
+        1.3198156514468087,
+        13.003101015219858
+      ]
+    },
+    "single": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 62,
+            "spent": 115,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 904200
+          },
+          {
+            "passed": 16,
+            "late": 9,
+            "calls": 71,
+            "spent": 143,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 792800
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 69,
+            "spent": 121,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 835300
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 64,
+            "spent": 120,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 794800
+          },
+          {
+            "passed": 4,
+            "late": 2,
+            "calls": 67,
+            "spent": 122,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 906700
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 57,
+            "spent": 99,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 788400
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 74,
+            "spent": 136,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 766100
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 65,
+            "spent": 127,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 761000
+          }
+        ],
+        "local": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 51,
+            "spent": 91,
+            "recovered": 1,
+            "empty": 0,
+            "ns": 882800
+          },
+          {
+            "passed": 16,
+            "late": 9,
+            "calls": 70,
+            "spent": 142,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 769500
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 69,
+            "spent": 121,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 771700
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 64,
+            "spent": 120,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 936300
+          },
+          {
+            "passed": 2,
+            "late": 0,
+            "calls": 61,
+            "spent": 112,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 885200
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 57,
+            "spent": 99,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 846400
+          },
+          {
+            "passed": 9,
+            "late": 1,
+            "calls": 69,
+            "spent": 128,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 875600
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 65,
+            "spent": 127,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 762900
+          }
+        ],
+        "global": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 64,
+            "spent": 112,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 853600
+          },
+          {
+            "passed": 15,
+            "late": 8,
+            "calls": 68,
+            "spent": 144,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 762500
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 67,
+            "spent": 125,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 803700
+          },
+          {
+            "passed": 9,
+            "late": 3,
+            "calls": 65,
+            "spent": 121,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 885500
+          },
+          {
+            "passed": 10,
+            "late": 8,
+            "calls": 69,
+            "spent": 128,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 815400
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 63,
+            "spent": 113,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 803800
+          },
+          {
+            "passed": 13,
+            "late": 5,
+            "calls": 72,
+            "spent": 132,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 875000
+          },
+          {
+            "passed": 9,
+            "late": 3,
+            "calls": 63,
+            "spent": 124,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 794500
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 7,
+            "late": 3,
+            "calls": 72,
+            "spent": 129,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 1097200
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 70,
+            "spent": 142,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 773100
+          },
+          {
+            "passed": 9,
+            "late": 6,
+            "calls": 64,
+            "spent": 117,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 853700
+          },
+          {
+            "passed": 10,
+            "late": 6,
+            "calls": 60,
+            "spent": 113,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 884700
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 62,
+            "spent": 116,
+            "recovered": 7,
+            "empty": 1,
+            "ns": 806100
+          },
+          {
+            "passed": 4,
+            "late": 2,
+            "calls": 67,
+            "spent": 121,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 916100
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 71,
+            "spent": 129,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 828900
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 64,
+            "spent": 127,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 1375300
+          }
+        ]
+      },
+      "totals": {
+        "passed": 351,
+        "late": 165,
+        "calls": 2096,
+        "spent": 3916,
+        "recovered": 116,
+        "empty": 16,
+        "ns": 27408800
+      },
+      "delta_pp": [
+        0.13020833333333331,
+        -2.075093961138689,
+        2.335510627805356
+      ]
+    },
+    "floor": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 70,
+            "spent": 125,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 1747700
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 72,
+            "spent": 143,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 1743700
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 76,
+            "spent": 131,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 1635700
+          },
+          {
+            "passed": 12,
+            "late": 7,
+            "calls": 66,
+            "spent": 129,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 1638400
+          },
+          {
+            "passed": 5,
+            "late": 3,
+            "calls": 75,
+            "spent": 133,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 1645900
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 64,
+            "spent": 114,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 1504900
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 79,
+            "spent": 144,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 2097600
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 70,
+            "spent": 136,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 1771700
+          }
+        ],
+        "local": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 61,
+            "spent": 108,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 1683400
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 72,
+            "spent": 144,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 1681700
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 75,
+            "spent": 130,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 1614100
+          },
+          {
+            "passed": 12,
+            "late": 7,
+            "calls": 66,
+            "spent": 129,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 1649200
+          },
+          {
+            "passed": 2,
+            "late": 0,
+            "calls": 63,
+            "spent": 116,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 1569800
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 64,
+            "spent": 112,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 1634300
+          },
+          {
+            "passed": 9,
+            "late": 1,
+            "calls": 73,
+            "spent": 134,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 1785100
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 70,
+            "spent": 136,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 1653000
+          }
+        ],
+        "global": [
+          {
+            "passed": 10,
+            "late": 3,
+            "calls": 72,
+            "spent": 125,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 1719600
+          },
+          {
+            "passed": 15,
+            "late": 8,
+            "calls": 73,
+            "spent": 149,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 2489900
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 78,
+            "spent": 140,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 1810400
+          },
+          {
+            "passed": 8,
+            "late": 3,
+            "calls": 66,
+            "spent": 126,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 1708100
+          },
+          {
+            "passed": 9,
+            "late": 7,
+            "calls": 70,
+            "spent": 126,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 1649500
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 65,
+            "spent": 119,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 1782900
+          },
+          {
+            "passed": 13,
+            "late": 5,
+            "calls": 79,
+            "spent": 147,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 1845500
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 68,
+            "spent": 133,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 1570100
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 3,
+            "late": 0,
+            "calls": 73,
+            "spent": 128,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 1797300
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 75,
+            "spent": 152,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 1650900
+          },
+          {
+            "passed": 10,
+            "late": 7,
+            "calls": 69,
+            "spent": 123,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 1639500
+          },
+          {
+            "passed": 10,
+            "late": 7,
+            "calls": 62,
+            "spent": 117,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 1656400
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 64,
+            "spent": 119,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 1624700
+          },
+          {
+            "passed": 3,
+            "late": 1,
+            "calls": 72,
+            "spent": 131,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 1968200
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 70,
+            "spent": 126,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 1802000
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 66,
+            "spent": 131,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 1603900
+          }
+        ]
+      },
+      "totals": {
+        "passed": 341,
+        "late": 160,
+        "calls": 2238,
+        "spent": 4156,
+        "recovered": 131,
+        "empty": 16,
+        "ns": 55375100
+      },
+      "delta_pp": [
+        1.4322916666666667,
+        -0.984056661651237,
+        3.8486399949845707
+      ]
+    },
+    "original": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 86,
+            "spent": 153,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 5491200
+          },
+          {
+            "passed": 17,
+            "late": 10,
+            "calls": 88,
+            "spent": 170,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 4838500
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 87,
+            "spent": 159,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 5946000
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 85,
+            "spent": 157,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 4656000
+          },
+          {
+            "passed": 6,
+            "late": 4,
+            "calls": 93,
+            "spent": 167,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 5710700
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 86,
+            "spent": 157,
+            "recovered": 8,
+            "empty": 0,
+            "ns": 5303600
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 99,
+            "spent": 173,
+            "recovered": 11,
+            "empty": 0,
+            "ns": 10869900
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 90,
+            "spent": 170,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 5372400
+          }
+        ],
+        "local": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 81,
+            "spent": 144,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5431700
+          },
+          {
+            "passed": 17,
+            "late": 10,
+            "calls": 89,
+            "spent": 173,
+            "recovered": 10,
+            "empty": 0,
+            "ns": 5427400
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 88,
+            "spent": 159,
+            "recovered": 10,
+            "empty": 0,
+            "ns": 5962200
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 87,
+            "spent": 158,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 5803500
+          },
+          {
+            "passed": 2,
+            "late": 0,
+            "calls": 83,
+            "spent": 155,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 6517500
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 89,
+            "spent": 161,
+            "recovered": 9,
+            "empty": 0,
+            "ns": 5285700
+          },
+          {
+            "passed": 9,
+            "late": 1,
+            "calls": 89,
+            "spent": 165,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 6018300
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 90,
+            "spent": 172,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 5319100
+          }
+        ],
+        "global": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 88,
+            "spent": 158,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 5487100
+          },
+          {
+            "passed": 15,
+            "late": 8,
+            "calls": 87,
+            "spent": 173,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 4927200
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 90,
+            "spent": 161,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5762400
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 86,
+            "spent": 158,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 5428600
+          },
+          {
+            "passed": 9,
+            "late": 7,
+            "calls": 93,
+            "spent": 164,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5393600
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 89,
+            "spent": 159,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 5400800
+          },
+          {
+            "passed": 13,
+            "late": 5,
+            "calls": 101,
+            "spent": 180,
+            "recovered": 9,
+            "empty": 0,
+            "ns": 6026700
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 86,
+            "spent": 168,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 5302900
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 6,
+            "late": 1,
+            "calls": 94,
+            "spent": 169,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 5529600
+          },
+          {
+            "passed": 15,
+            "late": 8,
+            "calls": 87,
+            "spent": 172,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4895400
+          },
+          {
+            "passed": 10,
+            "late": 7,
+            "calls": 87,
+            "spent": 159,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 5780500
+          },
+          {
+            "passed": 12,
+            "late": 7,
+            "calls": 86,
+            "spent": 154,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4896400
+          },
+          {
+            "passed": 14,
+            "late": 8,
+            "calls": 89,
+            "spent": 167,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 5416600
+          },
+          {
+            "passed": 3,
+            "late": 2,
+            "calls": 92,
+            "spent": 169,
+            "recovered": 0,
+            "empty": 0,
+            "ns": 5490200
+          },
+          {
+            "passed": 11,
+            "late": 6,
+            "calls": 94,
+            "spent": 170,
+            "recovered": 8,
+            "empty": 0,
+            "ns": 6010400
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 85,
+            "spent": 164,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 5348400
+          }
+        ]
+      },
+      "totals": {
+        "passed": 361,
+        "late": 173,
+        "calls": 2844,
+        "spent": 5238,
+        "recovered": 187,
+        "empty": 0,
+        "ns": 181050500
+      },
+      "delta_pp": [
+        -1.171875,
+        -2.8785079841185084,
+        0.5347579841185082
+      ]
+    },
+    "exact": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 73,
+            "spent": 126,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 6744100
+          },
+          {
+            "passed": 16,
+            "late": 9,
+            "calls": 76,
+            "spent": 152,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 6438300
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 80,
+            "spent": 140,
+            "recovered": 8,
+            "empty": 0,
+            "ns": 7009900
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 75,
+            "spent": 131,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 6982200
+          },
+          {
+            "passed": 5,
+            "late": 3,
+            "calls": 73,
+            "spent": 128,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 7682000
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 64,
+            "spent": 113,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 6322800
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 90,
+            "spent": 154,
+            "recovered": 11,
+            "empty": 0,
+            "ns": 7565100
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 77,
+            "spent": 145,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 6915600
+          }
+        ],
+        "local": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 61,
+            "spent": 109,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 6960900
+          },
+          {
+            "passed": 16,
+            "late": 9,
+            "calls": 78,
+            "spent": 154,
+            "recovered": 12,
+            "empty": 0,
+            "ns": 6519800
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 82,
+            "spent": 142,
+            "recovered": 10,
+            "empty": 0,
+            "ns": 7260100
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 76,
+            "spent": 130,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 5821900
+          },
+          {
+            "passed": 2,
+            "late": 0,
+            "calls": 60,
+            "spent": 107,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 6910600
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 65,
+            "spent": 114,
+            "recovered": 7,
+            "empty": 1,
+            "ns": 6555700
+          },
+          {
+            "passed": 9,
+            "late": 1,
+            "calls": 80,
+            "spent": 144,
+            "recovered": 7,
+            "empty": 0,
+            "ns": 7673400
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 79,
+            "spent": 149,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 6890200
+          }
+        ],
+        "global": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 73,
+            "spent": 128,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 7026800
+          },
+          {
+            "passed": 15,
+            "late": 8,
+            "calls": 74,
+            "spent": 155,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 6326300
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 84,
+            "spent": 147,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 7314300
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 72,
+            "spent": 124,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 6116800
+          },
+          {
+            "passed": 9,
+            "late": 7,
+            "calls": 78,
+            "spent": 130,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 7013100
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 65,
+            "spent": 115,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 6325400
+          },
+          {
+            "passed": 13,
+            "late": 5,
+            "calls": 87,
+            "spent": 157,
+            "recovered": 9,
+            "empty": 0,
+            "ns": 7720100
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 72,
+            "spent": 134,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 7182300
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 7,
+            "late": 2,
+            "calls": 72,
+            "spent": 126,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 6993500
+          },
+          {
+            "passed": 15,
+            "late": 7,
+            "calls": 77,
+            "spent": 149,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 6244900
+          },
+          {
+            "passed": 10,
+            "late": 7,
+            "calls": 72,
+            "spent": 126,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 6912600
+          },
+          {
+            "passed": 11,
+            "late": 7,
+            "calls": 71,
+            "spent": 122,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 5982100
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 73,
+            "spent": 133,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 6980200
+          },
+          {
+            "passed": 3,
+            "late": 2,
+            "calls": 78,
+            "spent": 139,
+            "recovered": 0,
+            "empty": 1,
+            "ns": 6496800
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 75,
+            "spent": 137,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 7500000
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 71,
+            "spent": 138,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 6737400
+          }
+        ]
+      },
+      "totals": {
+        "passed": 355,
+        "late": 169,
+        "calls": 2383,
+        "spent": 4298,
+        "recovered": 170,
+        "empty": 16,
+        "ns": 219125200
+      },
+      "delta_pp": [
+        -0.390625,
+        -2.0652056854443703,
+        1.2839556854443703
+      ]
+    },
+    "reset": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 66,
+            "spent": 109,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 7622100
+          },
+          {
+            "passed": 19,
+            "late": 11,
+            "calls": 72,
+            "spent": 136,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 4804600
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 65,
+            "spent": 112,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4181100
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 69,
+            "spent": 121,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4598800
+          },
+          {
+            "passed": 5,
+            "late": 2,
+            "calls": 76,
+            "spent": 125,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4951800
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 61,
+            "spent": 101,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 3884500
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 76,
+            "spent": 127,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5132500
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 70,
+            "spent": 130,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4903000
+          }
+        ],
+        "local": [
+          {
+            "passed": 8,
+            "late": 2,
+            "calls": 59,
+            "spent": 97,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 4396600
+          },
+          {
+            "passed": 19,
+            "late": 11,
+            "calls": 72,
+            "spent": 136,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 4839500
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 65,
+            "spent": 112,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4263300
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 69,
+            "spent": 121,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 4349300
+          },
+          {
+            "passed": 3,
+            "late": 0,
+            "calls": 64,
+            "spent": 106,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4405300
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 61,
+            "spent": 101,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 3743200
+          },
+          {
+            "passed": 9,
+            "late": 1,
+            "calls": 67,
+            "spent": 110,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4492700
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 70,
+            "spent": 130,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4260500
+          }
+        ],
+        "global": [
+          {
+            "passed": 8,
+            "late": 2,
+            "calls": 70,
+            "spent": 113,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4486000
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 69,
+            "spent": 131,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 5224200
+          },
+          {
+            "passed": 12,
+            "late": 5,
+            "calls": 70,
+            "spent": 124,
+            "recovered": 0,
+            "empty": 0,
+            "ns": 4479600
+          },
+          {
+            "passed": 10,
+            "late": 3,
+            "calls": 69,
+            "spent": 121,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4369100
+          },
+          {
+            "passed": 10,
+            "late": 7,
+            "calls": 77,
+            "spent": 127,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 4776700
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 68,
+            "spent": 117,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 3913500
+          },
+          {
+            "passed": 14,
+            "late": 6,
+            "calls": 79,
+            "spent": 138,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 4906800
+          },
+          {
+            "passed": 9,
+            "late": 3,
+            "calls": 65,
+            "spent": 125,
+            "recovered": 1,
+            "empty": 1,
+            "ns": 4375000
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 6,
+            "late": 1,
+            "calls": 75,
+            "spent": 127,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 4687100
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 73,
+            "spent": 139,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 4868000
+          },
+          {
+            "passed": 11,
+            "late": 7,
+            "calls": 63,
+            "spent": 109,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4558400
+          },
+          {
+            "passed": 12,
+            "late": 7,
+            "calls": 65,
+            "spent": 113,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4304200
+          },
+          {
+            "passed": 13,
+            "late": 6,
+            "calls": 72,
+            "spent": 120,
+            "recovered": 7,
+            "empty": 1,
+            "ns": 4590000
+          },
+          {
+            "passed": 4,
+            "late": 2,
+            "calls": 71,
+            "spent": 122,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4311100
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 73,
+            "spent": 124,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 4662800
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 68,
+            "spent": 129,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4149400
+          }
+        ]
+      },
+      "totals": {
+        "passed": 369,
+        "late": 170,
+        "calls": 2209,
+        "spent": 3853,
+        "recovered": 110,
+        "empty": 16,
+        "ns": 147490700
+      },
+      "delta_pp": [
+        -2.213541666666667,
+        -5.92166291391195,
+        1.4945795805786166
+      ]
+    },
+    "62001": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 65,
+            "spent": 107,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 5265900
+          },
+          {
+            "passed": 15,
+            "late": 9,
+            "calls": 64,
+            "spent": 128,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5478900
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 68,
+            "spent": 113,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 5095500
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 71,
+            "spent": 125,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 7195300
+          },
+          {
+            "passed": 5,
+            "late": 2,
+            "calls": 76,
+            "spent": 127,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 5362600
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 61,
+            "spent": 104,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4562800
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 75,
+            "spent": 125,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 5764100
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 72,
+            "spent": 133,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 5885000
+          }
+        ],
+        "local": [
+          {
+            "passed": 8,
+            "late": 2,
+            "calls": 56,
+            "spent": 93,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 5259300
+          },
+          {
+            "passed": 15,
+            "late": 9,
+            "calls": 64,
+            "spent": 128,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5262300
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 68,
+            "spent": 113,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 5355800
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 71,
+            "spent": 126,
+            "recovered": 8,
+            "empty": 1,
+            "ns": 5077900
+          },
+          {
+            "passed": 3,
+            "late": 0,
+            "calls": 61,
+            "spent": 102,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4969900
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 61,
+            "spent": 104,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4379700
+          },
+          {
+            "passed": 9,
+            "late": 1,
+            "calls": 65,
+            "spent": 107,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 5252800
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 72,
+            "spent": 133,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 5120800
+          }
+        ],
+        "global": [
+          {
+            "passed": 8,
+            "late": 2,
+            "calls": 70,
+            "spent": 115,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 5551300
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 62,
+            "spent": 123,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 5309400
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 72,
+            "spent": 128,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 5079200
+          },
+          {
+            "passed": 10,
+            "late": 3,
+            "calls": 72,
+            "spent": 126,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 5151300
+          },
+          {
+            "passed": 11,
+            "late": 8,
+            "calls": 72,
+            "spent": 124,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 5549000
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 65,
+            "spent": 114,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4638700
+          },
+          {
+            "passed": 13,
+            "late": 5,
+            "calls": 76,
+            "spent": 129,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5560200
+          },
+          {
+            "passed": 9,
+            "late": 3,
+            "calls": 66,
+            "spent": 126,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 5108900
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 8,
+            "late": 3,
+            "calls": 76,
+            "spent": 128,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 5430600
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 71,
+            "spent": 140,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 5438500
+          },
+          {
+            "passed": 9,
+            "late": 6,
+            "calls": 69,
+            "spent": 116,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 4954100
+          },
+          {
+            "passed": 11,
+            "late": 7,
+            "calls": 65,
+            "spent": 111,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4922200
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 66,
+            "spent": 114,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 5014600
+          },
+          {
+            "passed": 4,
+            "late": 2,
+            "calls": 74,
+            "spent": 126,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4978500
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 74,
+            "spent": 122,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5476200
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 70,
+            "spent": 132,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 5074800
+          }
+        ]
+      },
+      "totals": {
+        "passed": 352,
+        "late": 165,
+        "calls": 2190,
+        "spent": 3842,
+        "recovered": 121,
+        "empty": 16,
+        "ns": 168526100
+      },
+      "delta_pp": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "62002": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 67,
+            "spent": 112,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 4709300
+          },
+          {
+            "passed": 15,
+            "late": 9,
+            "calls": 65,
+            "spent": 129,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 4611000
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 68,
+            "spent": 113,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 4338900
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 73,
+            "spent": 128,
+            "recovered": 7,
+            "empty": 1,
+            "ns": 4485600
+          },
+          {
+            "passed": 5,
+            "late": 2,
+            "calls": 76,
+            "spent": 127,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4676900
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 60,
+            "spent": 102,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 3724100
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 75,
+            "spent": 126,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4848000
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 72,
+            "spent": 133,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4681900
+          }
+        ],
+        "local": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 58,
+            "spent": 98,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4320300
+          },
+          {
+            "passed": 15,
+            "late": 9,
+            "calls": 65,
+            "spent": 129,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 4724500
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 68,
+            "spent": 113,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 4678200
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 73,
+            "spent": 128,
+            "recovered": 8,
+            "empty": 1,
+            "ns": 4450300
+          },
+          {
+            "passed": 3,
+            "late": 0,
+            "calls": 61,
+            "spent": 102,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4211200
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 60,
+            "spent": 102,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4131900
+          },
+          {
+            "passed": 9,
+            "late": 1,
+            "calls": 66,
+            "spent": 109,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 4661400
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 72,
+            "spent": 133,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4631200
+          }
+        ],
+        "global": [
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 72,
+            "spent": 120,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 4492900
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 63,
+            "spent": 124,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 4683800
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 72,
+            "spent": 128,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4541600
+          },
+          {
+            "passed": 10,
+            "late": 3,
+            "calls": 72,
+            "spent": 126,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 4535300
+          },
+          {
+            "passed": 11,
+            "late": 8,
+            "calls": 72,
+            "spent": 124,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 5320100
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 64,
+            "spent": 112,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4122100
+          },
+          {
+            "passed": 13,
+            "late": 5,
+            "calls": 76,
+            "spent": 129,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 4893500
+          },
+          {
+            "passed": 9,
+            "late": 3,
+            "calls": 67,
+            "spent": 128,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4491600
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 7,
+            "late": 2,
+            "calls": 75,
+            "spent": 128,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 4890900
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 71,
+            "spent": 140,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4668600
+          },
+          {
+            "passed": 9,
+            "late": 6,
+            "calls": 68,
+            "spent": 113,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 4562000
+          },
+          {
+            "passed": 11,
+            "late": 7,
+            "calls": 65,
+            "spent": 111,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4771600
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 66,
+            "spent": 114,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 4546600
+          },
+          {
+            "passed": 4,
+            "late": 2,
+            "calls": 75,
+            "spent": 127,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4710500
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 74,
+            "spent": 122,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5273200
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 70,
+            "spent": 132,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4427000
+          }
+        ]
+      },
+      "totals": {
+        "passed": 354,
+        "late": 164,
+        "calls": 2201,
+        "spent": 3862,
+        "recovered": 125,
+        "empty": 16,
+        "ns": 146816000
+      },
+      "delta_pp": [
+        -0.2604166666666667,
+        -0.8763020833333333,
+        0.35546874999999994
+      ]
+    },
+    "62003": {
+      "rows": {
+        "normal": [
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 65,
+            "spent": 108,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4776800
+          },
+          {
+            "passed": 15,
+            "late": 9,
+            "calls": 66,
+            "spent": 130,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 4609300
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 69,
+            "spent": 114,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 4416500
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 72,
+            "spent": 127,
+            "recovered": 7,
+            "empty": 1,
+            "ns": 4653700
+          },
+          {
+            "passed": 5,
+            "late": 2,
+            "calls": 75,
+            "spent": 127,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4690500
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 61,
+            "spent": 104,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 3851500
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 76,
+            "spent": 129,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 5142900
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 72,
+            "spent": 133,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4330300
+          }
+        ],
+        "local": [
+          {
+            "passed": 8,
+            "late": 2,
+            "calls": 56,
+            "spent": 93,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 4286700
+          },
+          {
+            "passed": 15,
+            "late": 9,
+            "calls": 66,
+            "spent": 130,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 5038800
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 69,
+            "spent": 114,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 4417300
+          },
+          {
+            "passed": 14,
+            "late": 7,
+            "calls": 72,
+            "spent": 127,
+            "recovered": 8,
+            "empty": 1,
+            "ns": 4545300
+          },
+          {
+            "passed": 3,
+            "late": 0,
+            "calls": 61,
+            "spent": 102,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4244700
+          },
+          {
+            "passed": 11,
+            "late": 4,
+            "calls": 61,
+            "spent": 104,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4075500
+          },
+          {
+            "passed": 9,
+            "late": 1,
+            "calls": 67,
+            "spent": 112,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 4569300
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 72,
+            "spent": 133,
+            "recovered": 4,
+            "empty": 1,
+            "ns": 4633800
+          }
+        ],
+        "global": [
+          {
+            "passed": 8,
+            "late": 2,
+            "calls": 71,
+            "spent": 116,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4695400
+          },
+          {
+            "passed": 13,
+            "late": 7,
+            "calls": 63,
+            "spent": 124,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 4607000
+          },
+          {
+            "passed": 10,
+            "late": 4,
+            "calls": 71,
+            "spent": 125,
+            "recovered": 2,
+            "empty": 0,
+            "ns": 4549400
+          },
+          {
+            "passed": 10,
+            "late": 3,
+            "calls": 72,
+            "spent": 126,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 5157500
+          },
+          {
+            "passed": 11,
+            "late": 8,
+            "calls": 72,
+            "spent": 124,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 5201500
+          },
+          {
+            "passed": 9,
+            "late": 2,
+            "calls": 67,
+            "spent": 118,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4139800
+          },
+          {
+            "passed": 13,
+            "late": 5,
+            "calls": 76,
+            "spent": 129,
+            "recovered": 5,
+            "empty": 0,
+            "ns": 4909500
+          },
+          {
+            "passed": 9,
+            "late": 3,
+            "calls": 67,
+            "spent": 128,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4459100
+          }
+        ],
+        "mixed": [
+          {
+            "passed": 8,
+            "late": 3,
+            "calls": 76,
+            "spent": 128,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 4702700
+          },
+          {
+            "passed": 16,
+            "late": 8,
+            "calls": 71,
+            "spent": 140,
+            "recovered": 3,
+            "empty": 0,
+            "ns": 4930000
+          },
+          {
+            "passed": 9,
+            "late": 6,
+            "calls": 69,
+            "spent": 118,
+            "recovered": 6,
+            "empty": 0,
+            "ns": 4863800
+          },
+          {
+            "passed": 11,
+            "late": 7,
+            "calls": 65,
+            "spent": 112,
+            "recovered": 5,
+            "empty": 1,
+            "ns": 4770400
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 66,
+            "spent": 114,
+            "recovered": 6,
+            "empty": 1,
+            "ns": 4970700
+          },
+          {
+            "passed": 4,
+            "late": 2,
+            "calls": 73,
+            "spent": 124,
+            "recovered": 2,
+            "empty": 1,
+            "ns": 4751500
+          },
+          {
+            "passed": 12,
+            "late": 6,
+            "calls": 74,
+            "spent": 122,
+            "recovered": 4,
+            "empty": 0,
+            "ns": 4945600
+          },
+          {
+            "passed": 11,
+            "late": 5,
+            "calls": 70,
+            "spent": 132,
+            "recovered": 3,
+            "empty": 1,
+            "ns": 4532300
+          }
+        ]
+      },
+      "totals": {
+        "passed": 352,
+        "late": 165,
+        "calls": 2203,
+        "spent": 3867,
+        "recovered": 129,
+        "empty": 16,
+        "ns": 148469100
+      },
+      "delta_pp": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

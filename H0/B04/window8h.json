@@ -1,0 +1,32 @@
+{
+  "start": "2026-12-22T00:49:38+08:00",
+  "deadline": "2026-12-22T08:49:38+08:00",
+  "initial": {
+    "time": "2026-12-22T00:51:36+08:00",
+    "pid": 340,
+    "model": "54004-prefix-original",
+    "step": 1720,
+    "loss": 0.0001437832834199071,
+    "grad_norm": 0.006409634370356798,
+    "seq_s": 4377.8,
+    "completed": 0,
+    "total_models": 9
+  },
+  "state": "window_ended",
+  "supervisor": 23536,
+  "active_folder": "amd_replications01",
+  "checked": "2026-12-22T08:49:40+08:00",
+  "last_logged": {
+    "time": "2026-12-22T08:49:28+08:00",
+    "pid": 8348,
+    "model": "54002-prefix-mixed",
+    "step": 3300,
+    "loss": 0.00020462712564039975,
+    "grad_norm": 0.0056079993955791,
+    "seq_s": 12048.6,
+    "completed": 5,
+    "total_models": 15
+  },
+  "main_reports": 9,
+  "replication_reports": 5
+}

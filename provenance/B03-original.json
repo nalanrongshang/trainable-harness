@@ -1,0 +1,19 @@
+{
+  "run.py": "ab29893642dcebc0be706c92ae333f7e27187505277d4b20f7e54e0a9f86a774",
+  "tasks.py": "33d933de8cac1045d6a1a2d6c9bdccdd8efba8f8de71c63350ab2d9d9e5aa340",
+  "protocol.md": "3d95a749c547add299ae6b9999e533d9a11f76bde1069f96ff374087712409e6",
+  "START.md": "7aa32fa9e59cd97329ae8d4ae8f0abf550077b12739b372d0302ae0f57e017c1",
+  "controller.py": "f97c4d036cae8cf0b971a733d7e2446444b0fe93c63f2b5c8dee8cc2c561592c",
+  "partner/common.py": "c7c218eb266a3ceeb9254283fcc519815b1486978ff54df30d08a61ac160a38f",
+  "partner/prefix_model.py": "95fc55bd001fb15f40a8b0ef9a9a7b750344a4d8cb12fd52c18e673a9e360875",
+  "partner/__init__.py": "fc3f253e0f154725c32f39b4d81679c64c7944f0e91d9501730da437ef15b3c5",
+  "partner/fixtures/cases.py": "6bf171f09db56eb1e93fe70feea440872cbdb31dc79a23b0d28ad0ef7d264f62",
+  "partner/fixtures/__init__.py": "31e251c1dddba9c46bb5f3081f921984be053e0290141a510b894ba578e6b97a",
+  "partner/grader/sqlite_grader.py": "bf62f61beaf4068e75df6a6d688e74712fae1cd2364c0572f2935608ec374136",
+  "partner/grader/zip_grader.py": "d5b5bf3a464725e7d08f90150d47b9f72d8b8b683da3bf9ad793ffd340ace792",
+  "partner/grader/__init__.py": "2d50c9045009a29e1f607f61ce2935dc294b62009daa1187b8c0f7140e44e865",
+  "partner/sqlite_adapter/env.py": "4a3d0e4ff2b5e1b2c783af39aef9e8ed2effe95eb70a25c97f22343d11b65f8e",
+  "partner/sqlite_adapter/__init__.py": "994e808397081b17a59f3fc1b98713711c40aaccb15f8828f4a066542a7c107b",
+  "partner/zip_adapter/env.py": "c6bddf490f040f32d3a32ec43aad3d88e2badc3d4daa47e1d4e50f5000b1178d",
+  "partner/zip_adapter/__init__.py": "1ae32a48e884b95df817c3a13b0b9ed24bdb2d29d2edb84ad8101a6c6b71f1f9"
+}

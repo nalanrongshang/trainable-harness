@@ -1,0 +1,99 @@
+{
+  "task": "ticket",
+  "number": 3,
+  "arm": "D",
+  "question": "查找编号 TK-313 的 amount，只答金额数字。",
+  "expected": "4365",
+  "answer": "4365",
+  "sources": [],
+  "error": "",
+  "requests": [
+    {
+      "tokens": 23520,
+      "input": 23496,
+      "output": 24,
+      "reported": "gpt-6.3-astra"
+    }
+  ],
+  "passed": true,
+  "events": [
+    "搜索项目"
+  ],
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "outer": {
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "整理当前任务",
+        "execute",
+        true,
+        9
+      ],
+      [
+        "生成回答",
+        "execute",
+        true,
+        5
+      ]
+    ],
+    "spent": 5
+  },
+  "seconds": 2.627,
+  "steps": [
+    {
+      "name": "find_text",
+      "target": "TK-313",
+      "result": {
+        "matches": [
+          "ledger.txt:1 TK-313 | amount=4365"
+        ],
+        "summary": "1 处匹配"
+      },
+      "origin": "policy"
+    }
+  ],
+  "decisions": [
+    {
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "list_files",
+          ""
+        ],
+        [
+          "find_text",
+          "TK-313"
+        ]
+      ],
+      "picked": [
+        "find_text",
+        "TK-313"
+      ],
+      "at": 0,
+      "scores": null
+    },
+    {
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "list_files",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "at": 1,
+      "scores": null
+    }
+  ]
+}

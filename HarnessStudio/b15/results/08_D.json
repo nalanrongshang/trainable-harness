@@ -1,0 +1,79 @@
+{
+  "case": 8,
+  "arm": "D",
+  "family": "repair",
+  "question": "先跑单元测试。失败时仅修复 settings.json 并重新测试。原本通过就不修改。通过后只答 PASS。",
+  "expected": "PASS",
+  "requests": [
+    {
+      "tokens": 23732,
+      "input": 23712,
+      "output": 20,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "PASS",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.647,
+  "steps": [
+    {
+      "name": "run_tests",
+      "target": "",
+      "result": {
+        "command": "python -m unittest discover -v",
+        "output": "test_factor (test_config.Checks.test_factor) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 1 test in 0.000s\r\n\r\nOK\r\n",
+        "exit": 0,
+        "summary": "退出码 0"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "run_tests",
+          ""
+        ],
+        [
+          "read_file",
+          "settings.json"
+        ]
+      ],
+      "picked": [
+        "run_tests",
+        ""
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "settings.json"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

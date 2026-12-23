@@ -1,0 +1,170 @@
+{
+  "case": 1,
+  "arm": "D",
+  "family": "route",
+  "question": "搜索记录 QA-282，沿 next 和 active 找到 value，再减去 tax.txt 中的 tax。只答整数。",
+  "expected": "1305",
+  "requests": [
+    {
+      "tokens": 23836,
+      "input": 23760,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24224,
+      "input": 24200,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "1305",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 5.873,
+  "steps": [
+    {
+      "name": "find_text",
+      "target": "QA-282",
+      "result": {
+        "matches": [
+          "events.txt:1 QA-282 next=dispatch.md"
+        ],
+        "summary": "1 处匹配"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "tax.txt",
+      "result": {
+        "content": "tax=18",
+        "truncated": false,
+        "summary": "读取 6 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "dispatch.md",
+      "result": {
+        "content": "active=lake.txt",
+        "truncated": false,
+        "summary": "读取 15 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "lake.txt",
+      "result": {
+        "content": "value=1323",
+        "truncated": false,
+        "summary": "读取 10 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "find_text",
+          "QA-282"
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ]
+      ],
+      "picked": [
+        "find_text",
+        "QA-282"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ],
+        [
+          "read_file",
+          "events.txt"
+        ],
+        [
+          "read_file",
+          "dispatch.md"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "tax.txt"
+      ],
+      "scores": null
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    },
+    {
+      "at": 3,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "lake.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "lake.txt"
+      ],
+      "scores": null
+    },
+    {
+      "at": 4,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

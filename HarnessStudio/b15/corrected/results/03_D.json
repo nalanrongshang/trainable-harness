@@ -1,0 +1,154 @@
+{
+  "case": 3,
+  "arm": "D",
+  "family": "conditional_run",
+  "question": "请执行 summary.py，依照它输出的路径读取 total，再减掉 base.txt 的 deduction。只答整数。",
+  "expected": "957",
+  "requests": [
+    {
+      "tokens": 23856,
+      "input": 23780,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24028,
+      "input": 24008,
+      "output": 20,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "957",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 5.287,
+  "steps": [
+    {
+      "name": "run_python",
+      "target": "summary.py",
+      "result": {
+        "command": "python summary.py",
+        "output": "register.txt\r\n",
+        "exit": 0,
+        "summary": "退出码 0"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "base.txt",
+      "result": {
+        "content": "deduction=37",
+        "truncated": false,
+        "summary": "读取 12 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "register.txt",
+      "result": {
+        "content": "XZ-531 total=994",
+        "truncated": false,
+        "summary": "读取 16 字符"
+      },
+      "origin": "model"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "run_python",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "base.txt"
+        ]
+      ],
+      "picked": [
+        "run_python",
+        "summary.py"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "base.txt"
+        ],
+        [
+          "read_file",
+          "register.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "base.txt"
+      ],
+      "scores": null
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    },
+    {
+      "at": 3,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

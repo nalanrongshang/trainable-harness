@@ -1,0 +1,4 @@
+{"time": "2026-12-22T00:25:47+08:00", "pid": 11840, "model": "54004-prefix-original", "step": 1, "loss": 1.509621500968933, "grad_norm": 4.290524959564209, "seq_s": 2063.1, "completed": 0, "total_models": 2}
+{"time": "2026-12-22T00:25:47+08:00", "pid": 11840, "model": "54004-prefix-original", "step": 3, "loss": 1.1397573947906494, "grad_norm": 1.6007438898086548, "seq_s": 1298.4, "completed": 0, "total_models": 2}
+{"time": "2026-12-22T00:25:47+08:00", "pid": 11840, "model": "54005-gru-mixed", "step": 1, "loss": 1.4289662837982178, "grad_norm": 0.8896833658218384, "seq_s": 2848.0, "completed": 1, "total_models": 2}
+{"time": "2026-12-22T00:25:47+08:00", "pid": 11840, "model": "54005-gru-mixed", "step": 3, "loss": 1.3606996536254883, "grad_norm": 1.0752698183059692, "seq_s": 1725.2, "completed": 1, "total_models": 2}

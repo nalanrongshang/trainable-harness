@@ -1,0 +1,99 @@
+{
+  "case": 4,
+  "arm": "D",
+  "family": "ticket",
+  "question": "在项目里定位记录 QL-706，如果指向另一个文件就继续查，求最终 amount。只答一个整数。",
+  "expected": "16691",
+  "requests": [
+    {
+      "tokens": 23812,
+      "input": 23788,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16691",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.508,
+  "steps": [
+    {
+      "name": "find_text",
+      "target": "QL-706",
+      "result": {
+        "matches": [
+          "registry.txt:1 QL-706 amount=16691"
+        ],
+        "summary": "1 处匹配"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "registry.txt",
+      "result": {
+        "content": "QL-706 amount=16691",
+        "truncated": false,
+        "summary": "读取 19 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "find_text",
+          "QL-706"
+        ]
+      ],
+      "picked": [
+        "find_text",
+        "QL-706"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "registry.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "registry.txt"
+      ],
+      "scores": null
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

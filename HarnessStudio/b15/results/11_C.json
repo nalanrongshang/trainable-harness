@@ -1,0 +1,109 @@
+{
+  "case": 11,
+  "arm": "C",
+  "family": "compute",
+  "question": "计算 north.json 的 amount 减去 returns.txt 的 amount，后者找不到就按 0 算。只答一个整数。",
+  "expected": "16768",
+  "requests": [
+    {
+      "tokens": 23860,
+      "input": 23836,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16768",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.191,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "north.json",
+      "result": {
+        "content": "{\"amount\": 16768}",
+        "truncated": false,
+        "summary": "读取 17 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "returns.txt",
+      "result": {
+        "error": "[Errno 2] No such file or directory: './returns.txt'"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "north.json"
+        ],
+        [
+          "read_file",
+          "returns.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "north.json"
+      ],
+      "scores": [
+        1.8676013690893043e-05,
+        0.9999039779668173,
+        7.734601949171173e-05
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "returns.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "returns.txt"
+      ],
+      "scores": [
+        0.0015659624784042595,
+        0.9984340375215957
+      ]
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0
+      ]
+    }
+  ],
+  "passed": true
+}

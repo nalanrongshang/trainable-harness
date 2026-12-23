@@ -1,0 +1,122 @@
+{
+  "case": 7,
+  "arm": "C",
+  "family": "execute",
+  "question": "请运行 summary.py。输出数字直接报告，输出文件名则返回所指文件的 amount。只答一个整数。",
+  "expected": "16724",
+  "requests": [
+    {
+      "tokens": 23812,
+      "input": 23788,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16724",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.294,
+  "steps": [
+    {
+      "name": "run_python",
+      "target": "summary.py",
+      "result": {
+        "command": "python summary.py",
+        "output": "north.json\r\n",
+        "exit": 0,
+        "summary": "退出码 0"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "north.json",
+      "result": {
+        "content": "{\"amount\": 16724}",
+        "truncated": false,
+        "summary": "读取 17 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "run_python",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "run_python",
+        "summary.py"
+      ],
+      "scores": [
+        1.3640868216090018e-05,
+        0.9997837139600102,
+        0.00020264517177361635
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "north.json"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "north.json"
+      ],
+      "scores": [
+        0.00037779796675001145,
+        0.00026893275086109004,
+        0.9993532692823889
+      ]
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        0.9997340498576877,
+        0.0002659501423122188
+      ]
+    }
+  ],
+  "passed": true
+}

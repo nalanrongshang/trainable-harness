@@ -1,0 +1,81 @@
+.general main,.general #open,body:not(.general) #general{display:none}
+.switch{display:flex;gap:3px;padding:3px;background:#f0f3f2;border-radius:9px}
+.switch button{padding:5px 14px;color:var(--muted)}
+.general #generalTab,body:not(.general) #codeTab{background:white;box-shadow:0 1px 3px #0001;color:var(--green);font-weight:600}
+#settings{color:var(--green);border:1px solid var(--line)}
+#modelName{max-width:18vw;overflow:hidden;text-overflow:ellipsis}
+#general{height:calc(100dvh - 59px);display:grid;grid-template-columns:clamp(206px,17vw,300px) minmax(0,1fr)}
+#general aside{padding:20px 14px 18px;gap:8px}
+#general aside small{padding:3px 8px}
+#general aside small:first-of-type{margin-top:18px}
+#threads{flex:1;overflow:auto}
+#threads button{width:100%;display:block;text-overflow:ellipsis;overflow:hidden;text-align:left;padding:10px;margin-bottom:4px}
+#threads .active{background:#e1eee8;color:var(--green)}
+#gpt{color:var(--green);font-weight:600}
+#feed{flex:1;overflow:auto;display:flex;flex-direction:column;padding:22px 26px 0}
+#welcome,#turns{width:min(100%,790px);margin:0 auto}
+#welcome{text-align:center;margin:auto;padding:22px 0}
+#welcome img{width:54px}
+#welcome h1{font-size:29px;letter-spacing:-.7px}
+#welcome p{font-size:15px}
+#actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:32px 0 0}
+#actions button{border:1px solid var(--line);border-radius:15px;flex-direction:column;align-items:flex-start;padding:18px;gap:4px;font-size:15px;font-weight:600;white-space:normal;text-align:left}
+#actions button:hover{background:#f5faf7;border-color:#9bc7b5}
+#actions small{font-weight:400}
+#actions b{color:#197755;margin-bottom:12px;border-radius:10px;padding:9px;width:36px;height:36px;background:#e7f7ef}
+#actions b svg{width:18px;height:18px}
+#actions button:nth-child(2) b{background:#edf2fc;color:#446baa}
+#actions button:nth-child(3) b{background:#fff4e3;color:#a76822}
+#actions button:nth-child(4) b{background:#f4edff;color:#8361a6}
+#generalBox{border:1px solid #cedad4;border-radius:20px;box-shadow:0 4px 22px #16312408;width:min(calc(100% - 52px),800px);padding:13px 16px;margin:12px auto 0}
+#generalBox:focus-within{border-color:#74ad99}
+#question{font-size:15px;field-sizing:content;min-height:86px;max-height:24vh}
+#attach{background:var(--paper);border:1px solid var(--line)}
+#toolMode,#projectPick{background:#edf6f2;color:#165b47;border:1px solid #dbe8e2;padding:6px 9px;border-radius:8px;font:13px "Microsoft YaHei UI",sans-serif;cursor:pointer}
+#projectPick{display:block;max-width:140px;text-overflow:ellipsis;overflow:hidden}
+#projectPick[hidden]{display:none}
+.steps:not(:empty){margin:10px 0 16px;border-left:2px solid #a5d9c0;padding-left:13px}
+.steps .step{margin:5px 0;font-size:13px;color:#446458;overflow-wrap:anywhere}
+.step pre{max-height:250px;overflow:auto;background:var(--paper);padding:10px;margin:6px 0;border-radius:6px}
+.sources{display:flex;flex-wrap:wrap;gap:6px}
+.source{margin-top:10px;color:var(--green);background:var(--mint);border-radius:9px;display:block;padding:6px 10px;text-decoration:none;font-size:13px;overflow-wrap:anywhere}
+.source:hover{text-decoration:underline}
+.answer .inlineLink{color:#08674d;text-decoration-thickness:1px;text-underline-offset:3px}
+.answer strong{font-size:inherit;letter-spacing:normal}
+.answer code,.answer .snippet{font:13px/1.65 var(--mono);border-radius:6px;background:#f1f5f3;padding:2px 5px}
+.answer .snippet{padding:12px;max-height:340px;overflow:auto}
+#modal p{white-space:pre-wrap}
+@media(max-width:850px){#generalBox .row small{display:none}#generalBox .row{flex-wrap:wrap}}
+#submit{border-radius:12px;width:38px;height:38px}
+#privacy{justify-content:center;text-align:center;padding:12px 0 16px}
+#attachments{display:flex;gap:6px;flex-wrap:wrap}
+#attachments>div{border-radius:8px;background:var(--mint);color:var(--green);max-width:100%}
+#attachments button:first-child{display:block;overflow:hidden;text-overflow:ellipsis}
+#turns{font-size:15px}
+#turns .answer{white-space:pre-wrap;line-height:1.9}
+#turns .row{color:var(--muted);margin-top:10px}
+.fileNote{text-align:right;overflow-wrap:anywhere;font-size:12px;color:var(--muted);margin:-10px 0 16px}
+#config label{display:block;margin:5px 0;font-weight:600}
+#config{width:min(850px,96vw);max-height:94vh;padding:22px 26px}
+#config h2{margin:0}
+#config input,#config select{display:block;width:100%;font:14px "Segoe UI",sans-serif;color:var(--ink);background:white;border:1px solid #d6dedc;border-radius:7px;margin:5px 0 1px;padding:8px 10px}
+#config :disabled{background:#f5f8f7;color:var(--muted);opacity:1}
+#config label{font-size:13px}
+#config .fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#config .detail{grid-template-columns:1.2fr 1.2fr .9fr 1fr;margin:6px 0}
+#config .selected{background:#e4f5ec;color:var(--green);border-color:#72b79f}
+#routes{margin:14px 0 10px}
+#hint{padding:9px 13px;background:#f3f7f6;border-radius:8px}
+#choices{display:flex;flex-wrap:wrap;gap:6px;max-height:130px;overflow:auto}
+#choices button,#routes button,#modelBar button{border:1px solid var(--line)}
+#choices button.selected,#routes button.selected{border-color:#85baa4}
+#modelBar{margin:13px 0 9px}
+#modelBar strong{font-size:14px}
+#config #feedback{margin:9px 0}
+#config small{white-space:normal}
+@media(max-width:680px){#config .detail{grid-template-columns:1fr 1fr}#config{padding:16px}#count{display:none}}
+#config p{margin-bottom:12px;font-size:13px}
+#feedback{color:#aa481b;margin-bottom:12px}
+#modal p{max-height:52vh;overflow:auto}
+@media(max-width:950px){#actions{grid-template-columns:repeat(2,1fr)}.online,header i,header strong{display:none}#actions button{padding:12px}#general{grid-template-columns:175px minmax(0,1fr)}#welcome h1{font-size:22px}}
+@media(max-width:700px){#general{grid-template-columns:1fr}#general aside{flex-direction:row;padding:5px;overflow:auto}#general aside small,#threads{display:none}#general{grid-template-rows:48px minmax(0,1fr)}header{gap:3px}header img,#modelName{display:none}#feed{padding:6px 14px}#generalBox{width:94%}.switch button{padding:5px 8px}}

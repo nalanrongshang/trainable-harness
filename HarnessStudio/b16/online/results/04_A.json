@@ -1,0 +1,71 @@
+{
+  "case": 4,
+  "arm": "A",
+  "family": "branch",
+  "question": "先读取 dispatch.md，若有 active 就顺着它取 value，否则用其中的 value。最后减掉 tax.txt 的 tax。只答整数。",
+  "expected": "1337",
+  "requests": [
+    {
+      "tokens": 23416,
+      "input": 23340,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 23760,
+      "input": 23560,
+      "output": 200,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24064,
+      "input": 24040,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "1337",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 9.15,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "dispatch.md",
+      "result": {
+        "content": "active=port.json",
+        "truncated": false,
+        "summary": "读取 16 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "port.json",
+      "result": {
+        "content": "{\"value\": 1355}",
+        "truncated": false,
+        "summary": "读取 15 字符"
+      },
+      "origin": "model"
+    },
+    {
+      "name": "read_file",
+      "target": "tax.txt",
+      "result": {
+        "content": "tax=18",
+        "truncated": false,
+        "summary": "读取 6 字符"
+      },
+      "origin": "model"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [],
+  "passed": true
+}

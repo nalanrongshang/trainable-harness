@@ -1,0 +1,70 @@
+{
+  "case": 3,
+  "arm": "D",
+  "family": "chain",
+  "question": "查 north.md 的本期 amount，沿文件引用找到数值为止。只答一个整数。",
+  "expected": "16680",
+  "requests": [
+    {
+      "tokens": 23548,
+      "input": 23524,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16680",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 4.237,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "north.md",
+      "result": {
+        "content": "amount = 16680",
+        "truncated": false,
+        "summary": "读取 14 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "north.md"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "north.md"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

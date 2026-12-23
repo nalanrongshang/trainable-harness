@@ -1,0 +1,45 @@
+{
+  "case": 4,
+  "arm": "A",
+  "family": "ticket",
+  "question": "在项目里定位记录 QL-706，如果指向另一个文件就继续查，求最终 amount。只答一个整数。",
+  "expected": "16691",
+  "requests": [
+    {
+      "tokens": 23404,
+      "input": 23324,
+      "output": 80,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 23580,
+      "input": 23556,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "16691",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 4.131,
+  "steps": [
+    {
+      "name": "find_text",
+      "target": "QL-706",
+      "result": {
+        "matches": [
+          "registry.txt:1 QL-706 amount=16691"
+        ],
+        "summary": "1 处匹配"
+      },
+      "origin": "model"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [],
+  "passed": true
+}

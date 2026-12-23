@@ -1,0 +1,27 @@
+{
+  "device": "AMD Radeon RX 6750 GRE 10GB",
+  "length": 32,
+  "batch": 2048,
+  "steps": 1000,
+  "width": 48,
+  "seeds": [
+    {
+      "seed": 56001,
+      "validation_brier": 0.1983422487974167
+    },
+    {
+      "seed": 56002,
+      "validation_brier": 0.1982172429561615
+    },
+    {
+      "seed": 56003,
+      "validation_brier": 0.1983429193496704
+    },
+    {
+      "seed": 56004,
+      "validation_brier": 0.19820383191108704
+    }
+  ],
+  "cpu_loss_delta": 0.0,
+  "cpu_param_delta": 4.76837158203125e-07
+}

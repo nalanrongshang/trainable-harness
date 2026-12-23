@@ -1,0 +1,110 @@
+{
+  "base": {
+    "real": 86,
+    "0": {
+      "passed": 44,
+      "cases": 64,
+      "both_pass": 12,
+      "pairs": 32,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 20,
+      "extra_writes": 32,
+      "actions": 128
+    },
+    "4": {
+      "passed": 44,
+      "cases": 64,
+      "both_pass": 12,
+      "pairs": 32,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 20,
+      "extra_writes": 32,
+      "actions": 128
+    },
+    "12": {
+      "passed": 42,
+      "cases": 64,
+      "both_pass": 10,
+      "pairs": 32,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 17,
+      "extra_writes": 27,
+      "actions": 118
+    }
+  },
+  "latest": {
+    "real": 78,
+    "0": {
+      "passed": 64,
+      "cases": 64,
+      "both_pass": 32,
+      "pairs": 32,
+      "inspect_first": 32,
+      "clean_pairs": 32,
+      "duplicate": 0,
+      "extra_writes": 0,
+      "actions": 160
+    },
+    "4": {
+      "passed": 44,
+      "cases": 64,
+      "both_pass": 12,
+      "pairs": 32,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 20,
+      "extra_writes": 32,
+      "actions": 128
+    },
+    "12": {
+      "passed": 42,
+      "cases": 64,
+      "both_pass": 10,
+      "pairs": 32,
+      "inspect_first": 0,
+      "clean_pairs": 0,
+      "duplicate": 17,
+      "extra_writes": 27,
+      "actions": 118
+    }
+  },
+  "history": {
+    "real": 85,
+    "0": {
+      "passed": 64,
+      "cases": 64,
+      "both_pass": 32,
+      "pairs": 32,
+      "inspect_first": 32,
+      "clean_pairs": 32,
+      "duplicate": 0,
+      "extra_writes": 0,
+      "actions": 160
+    },
+    "4": {
+      "passed": 64,
+      "cases": 64,
+      "both_pass": 32,
+      "pairs": 32,
+      "inspect_first": 32,
+      "clean_pairs": 32,
+      "duplicate": 0,
+      "extra_writes": 0,
+      "actions": 160
+    },
+    "12": {
+      "passed": 63,
+      "cases": 64,
+      "both_pass": 31,
+      "pairs": 32,
+      "inspect_first": 30,
+      "clean_pairs": 30,
+      "duplicate": 1,
+      "extra_writes": 2,
+      "actions": 158
+    }
+  }
+}

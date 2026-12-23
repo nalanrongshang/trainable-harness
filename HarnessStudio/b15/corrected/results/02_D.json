@@ -1,0 +1,154 @@
+{
+  "case": 2,
+  "arm": "D",
+  "family": "conditional_run",
+  "question": "请执行 summary.py，依照它输出的路径读取 total，再减掉 base.txt 的 deduction。只答整数。",
+  "expected": "926",
+  "requests": [
+    {
+      "tokens": 23856,
+      "input": 23780,
+      "output": 76,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    },
+    {
+      "tokens": 24020,
+      "input": 24000,
+      "output": 20,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "926",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 5.209,
+  "steps": [
+    {
+      "name": "run_python",
+      "target": "summary.py",
+      "result": {
+        "command": "python summary.py",
+        "output": "delivery.json\r\n",
+        "exit": 0,
+        "summary": "退出码 0"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "base.txt",
+      "result": {
+        "content": "deduction=37",
+        "truncated": false,
+        "summary": "读取 12 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "delivery.json",
+      "result": {
+        "content": "{\"total\": 963}",
+        "truncated": false,
+        "summary": "读取 14 字符"
+      },
+      "origin": "model"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "run_python",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "base.txt"
+        ]
+      ],
+      "picked": [
+        "run_python",
+        "summary.py"
+      ],
+      "scores": null
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ],
+        [
+          "read_file",
+          "base.txt"
+        ],
+        [
+          "read_file",
+          "delivery.json"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "base.txt"
+      ],
+      "scores": null
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    },
+    {
+      "at": 3,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "summary.py"
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": null
+    }
+  ],
+  "passed": true
+}

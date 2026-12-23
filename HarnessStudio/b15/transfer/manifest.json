@@ -1,0 +1,15 @@
+{
+  "trial.py": "7b8563c1eb3a15eb5d4183750ddcfee8c593eb7ac5caa9334fedf65b11cd65eb",
+  "controller.py": "751adbe27c3ec5e6e5e9b011f0d5d9b16e729fa924d4fb8789d46feb6e415cc2",
+  "world.py": "27d9b49fe69120bc0d782f1e9abcd3e92add5afef0c2db3e706cfc140e9ee9a0",
+  "protocol.md": "ffe6fb56666bf6086b624e7776df7886b1798efa1294f005dcbc85cf4de0efe9",
+  "frozen.npz": "89a88a64e13d3ced1e356d4eaeb703b49e15ab079d6afb76ee1e555164a973aa",
+  "train.jsonl": "b3b90eeb16a9f15a410fc3177d15c621d6476b19bd6cadd9a3b7f8b62b8956d0",
+  "studio.py": "6b9ed6fb0640a5de7b490a5868e4bf0d239732ebae20c2a63f6e2f88b82a8644",
+  "providers.py": "4e1f043531c90f5248881ca56ecbe367766e2c22d49465682453ac55da782bf5",
+  "turns.py": "c47df117e3a20938e1951daf53d59be46fb1f357ef516374740a0f8b1f31993a",
+  "agent_tools.py": "72e96965e3c5d2c9f59fa9f9efb6cdd2d17aedc172e738ce7497ceb4dd50a2a2",
+  "lab.py": "60e826d268a584d155b70e8d05a365051ba75d7b8f486364527ecf62d82f7683",
+  "transfer.py": "acbfd881ddf272b9ea9b26625eec5deaa0cb89a7b65a2041d8f0fbb622c3362e",
+  "transfer.md": "8a2be9a3adbeefdc0437ded362a15e1e48110921aab8da8e14d61f1cd78fb89c"
+}

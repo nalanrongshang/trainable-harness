@@ -1,0 +1,530 @@
+{
+  "False_normal": {
+    "fixed": {
+      "passed": 160,
+      "late": 80,
+      "calls": 1888,
+      "spent": 3628,
+      "recovered": 50,
+      "empty": 0
+    },
+    "fixed_feasible": {
+      "passed": 195,
+      "late": 100,
+      "calls": 1913,
+      "spent": 3622,
+      "recovered": 61,
+      "empty": 0
+    },
+    "60001": {
+      "passed": 210,
+      "late": 98,
+      "calls": 1865,
+      "spent": 3457,
+      "recovered": 53,
+      "empty": 0
+    },
+    "60001_feasible": {
+      "passed": 217,
+      "late": 104,
+      "calls": 1874,
+      "spent": 3469,
+      "recovered": 55,
+      "empty": 0
+    },
+    "reset": {
+      "passed": 207,
+      "late": 96,
+      "calls": 1915,
+      "spent": 3542,
+      "recovered": 66,
+      "empty": 0
+    },
+    "reset_feasible": {
+      "passed": 216,
+      "late": 103,
+      "calls": 1923,
+      "spent": 3545,
+      "recovered": 69,
+      "empty": 0
+    },
+    "prior": {
+      "passed": 225,
+      "late": 110,
+      "calls": 1929,
+      "spent": 3635,
+      "recovered": 70,
+      "empty": 0
+    },
+    "counts": {
+      "passed": 226,
+      "late": 110,
+      "calls": 1939,
+      "spent": 3652,
+      "recovered": 75,
+      "empty": 0
+    }
+  },
+  "False_local": {
+    "fixed": {
+      "passed": 119,
+      "late": 39,
+      "calls": 1866,
+      "spent": 3569,
+      "recovered": 56,
+      "empty": 0
+    },
+    "fixed_feasible": {
+      "passed": 145,
+      "late": 50,
+      "calls": 1886,
+      "spent": 3560,
+      "recovered": 68,
+      "empty": 0
+    },
+    "60001": {
+      "passed": 162,
+      "late": 50,
+      "calls": 1835,
+      "spent": 3393,
+      "recovered": 44,
+      "empty": 0
+    },
+    "60001_feasible": {
+      "passed": 165,
+      "late": 52,
+      "calls": 1845,
+      "spent": 3400,
+      "recovered": 45,
+      "empty": 0
+    },
+    "reset": {
+      "passed": 158,
+      "late": 47,
+      "calls": 1898,
+      "spent": 3489,
+      "recovered": 64,
+      "empty": 0
+    },
+    "reset_feasible": {
+      "passed": 165,
+      "late": 52,
+      "calls": 1904,
+      "spent": 3486,
+      "recovered": 70,
+      "empty": 0
+    },
+    "prior": {
+      "passed": 167,
+      "late": 52,
+      "calls": 1898,
+      "spent": 3554,
+      "recovered": 73,
+      "empty": 0
+    },
+    "counts": {
+      "passed": 169,
+      "late": 53,
+      "calls": 1898,
+      "spent": 3550,
+      "recovered": 74,
+      "empty": 0
+    }
+  },
+  "False_global": {
+    "fixed": {
+      "passed": 158,
+      "late": 78,
+      "calls": 1925,
+      "spent": 3695,
+      "recovered": 54,
+      "empty": 0
+    },
+    "fixed_feasible": {
+      "passed": 200,
+      "late": 105,
+      "calls": 1952,
+      "spent": 3692,
+      "recovered": 71,
+      "empty": 0
+    },
+    "60001": {
+      "passed": 204,
+      "late": 92,
+      "calls": 1892,
+      "spent": 3501,
+      "recovered": 48,
+      "empty": 0
+    },
+    "60001_feasible": {
+      "passed": 208,
+      "late": 95,
+      "calls": 1899,
+      "spent": 3511,
+      "recovered": 49,
+      "empty": 0
+    },
+    "reset": {
+      "passed": 200,
+      "late": 89,
+      "calls": 1952,
+      "spent": 3603,
+      "recovered": 71,
+      "empty": 0
+    },
+    "reset_feasible": {
+      "passed": 211,
+      "late": 98,
+      "calls": 1960,
+      "spent": 3607,
+      "recovered": 76,
+      "empty": 0
+    },
+    "prior": {
+      "passed": 212,
+      "late": 97,
+      "calls": 1971,
+      "spent": 3705,
+      "recovered": 81,
+      "empty": 0
+    },
+    "counts": {
+      "passed": 213,
+      "late": 97,
+      "calls": 1963,
+      "spent": 3691,
+      "recovered": 78,
+      "empty": 0
+    }
+  },
+  "False_mixed": {
+    "fixed": {
+      "passed": 170,
+      "late": 85,
+      "calls": 1900,
+      "spent": 3641,
+      "recovered": 40,
+      "empty": 0
+    },
+    "fixed_feasible": {
+      "passed": 211,
+      "late": 110,
+      "calls": 1925,
+      "spent": 3638,
+      "recovered": 54,
+      "empty": 0
+    },
+    "60001": {
+      "passed": 206,
+      "late": 105,
+      "calls": 1862,
+      "spent": 3445,
+      "recovered": 35,
+      "empty": 0
+    },
+    "60001_feasible": {
+      "passed": 215,
+      "late": 111,
+      "calls": 1863,
+      "spent": 3452,
+      "recovered": 36,
+      "empty": 0
+    },
+    "reset": {
+      "passed": 200,
+      "late": 101,
+      "calls": 1950,
+      "spent": 3581,
+      "recovered": 66,
+      "empty": 0
+    },
+    "reset_feasible": {
+      "passed": 210,
+      "late": 107,
+      "calls": 1958,
+      "spent": 3585,
+      "recovered": 68,
+      "empty": 0
+    },
+    "prior": {
+      "passed": 219,
+      "late": 113,
+      "calls": 1952,
+      "spent": 3668,
+      "recovered": 61,
+      "empty": 0
+    },
+    "counts": {
+      "passed": 226,
+      "late": 116,
+      "calls": 1935,
+      "spent": 3657,
+      "recovered": 64,
+      "empty": 0
+    }
+  },
+  "True_normal": {
+    "fixed": {
+      "passed": 41,
+      "late": 21,
+      "calls": 2581,
+      "spent": 4966,
+      "recovered": 22,
+      "empty": 0
+    },
+    "fixed_feasible": {
+      "passed": 107,
+      "late": 56,
+      "calls": 2615,
+      "spent": 4938,
+      "recovered": 40,
+      "empty": 0
+    },
+    "60001": {
+      "passed": 95,
+      "late": 48,
+      "calls": 2620,
+      "spent": 4799,
+      "recovered": 31,
+      "empty": 0
+    },
+    "60001_feasible": {
+      "passed": 117,
+      "late": 60,
+      "calls": 2622,
+      "spent": 4792,
+      "recovered": 35,
+      "empty": 0
+    },
+    "reset": {
+      "passed": 89,
+      "late": 44,
+      "calls": 2629,
+      "spent": 4772,
+      "recovered": 31,
+      "empty": 0
+    },
+    "reset_feasible": {
+      "passed": 115,
+      "late": 62,
+      "calls": 2642,
+      "spent": 4786,
+      "recovered": 37,
+      "empty": 0
+    },
+    "prior": {
+      "passed": 131,
+      "late": 67,
+      "calls": 2629,
+      "spent": 4906,
+      "recovered": 57,
+      "empty": 0
+    },
+    "counts": {
+      "passed": 129,
+      "late": 65,
+      "calls": 2624,
+      "spent": 4913,
+      "recovered": 54,
+      "empty": 0
+    }
+  },
+  "True_local": {
+    "fixed": {
+      "passed": 26,
+      "late": 6,
+      "calls": 2521,
+      "spent": 4885,
+      "recovered": 18,
+      "empty": 0
+    },
+    "fixed_feasible": {
+      "passed": 63,
+      "late": 12,
+      "calls": 2542,
+      "spent": 4856,
+      "recovered": 28,
+      "empty": 0
+    },
+    "60001": {
+      "passed": 63,
+      "late": 16,
+      "calls": 2554,
+      "spent": 4727,
+      "recovered": 25,
+      "empty": 0
+    },
+    "60001_feasible": {
+      "passed": 74,
+      "late": 17,
+      "calls": 2570,
+      "spent": 4734,
+      "recovered": 27,
+      "empty": 0
+    },
+    "reset": {
+      "passed": 59,
+      "late": 14,
+      "calls": 2563,
+      "spent": 4711,
+      "recovered": 25,
+      "empty": 0
+    },
+    "reset_feasible": {
+      "passed": 70,
+      "late": 17,
+      "calls": 2573,
+      "spent": 4722,
+      "recovered": 27,
+      "empty": 0
+    },
+    "prior": {
+      "passed": 82,
+      "late": 18,
+      "calls": 2554,
+      "spent": 4835,
+      "recovered": 44,
+      "empty": 0
+    },
+    "counts": {
+      "passed": 83,
+      "late": 19,
+      "calls": 2552,
+      "spent": 4840,
+      "recovered": 40,
+      "empty": 0
+    }
+  },
+  "True_global": {
+    "fixed": {
+      "passed": 45,
+      "late": 25,
+      "calls": 2578,
+      "spent": 4959,
+      "recovered": 21,
+      "empty": 0
+    },
+    "fixed_feasible": {
+      "passed": 107,
+      "late": 56,
+      "calls": 2606,
+      "spent": 4936,
+      "recovered": 43,
+      "empty": 0
+    },
+    "60001": {
+      "passed": 97,
+      "late": 50,
+      "calls": 2597,
+      "spent": 4793,
+      "recovered": 41,
+      "empty": 0
+    },
+    "60001_feasible": {
+      "passed": 117,
+      "late": 60,
+      "calls": 2606,
+      "spent": 4792,
+      "recovered": 44,
+      "empty": 0
+    },
+    "reset": {
+      "passed": 95,
+      "late": 50,
+      "calls": 2615,
+      "spent": 4771,
+      "recovered": 38,
+      "empty": 0
+    },
+    "reset_feasible": {
+      "passed": 113,
+      "late": 60,
+      "calls": 2625,
+      "spent": 4781,
+      "recovered": 41,
+      "empty": 0
+    },
+    "prior": {
+      "passed": 118,
+      "late": 54,
+      "calls": 2629,
+      "spent": 4941,
+      "recovered": 63,
+      "empty": 0
+    },
+    "counts": {
+      "passed": 119,
+      "late": 55,
+      "calls": 2611,
+      "spent": 4932,
+      "recovered": 58,
+      "empty": 0
+    }
+  },
+  "True_mixed": {
+    "fixed": {
+      "passed": 50,
+      "late": 23,
+      "calls": 2561,
+      "spent": 4939,
+      "recovered": 30,
+      "empty": 0
+    },
+    "fixed_feasible": {
+      "passed": 112,
+      "late": 55,
+      "calls": 2594,
+      "spent": 4915,
+      "recovered": 48,
+      "empty": 0
+    },
+    "60001": {
+      "passed": 106,
+      "late": 55,
+      "calls": 2595,
+      "spent": 4773,
+      "recovered": 39,
+      "empty": 0
+    },
+    "60001_feasible": {
+      "passed": 123,
+      "late": 62,
+      "calls": 2612,
+      "spent": 4784,
+      "recovered": 42,
+      "empty": 0
+    },
+    "reset": {
+      "passed": 102,
+      "late": 51,
+      "calls": 2614,
+      "spent": 4753,
+      "recovered": 40,
+      "empty": 0
+    },
+    "reset_feasible": {
+      "passed": 129,
+      "late": 66,
+      "calls": 2620,
+      "spent": 4766,
+      "recovered": 44,
+      "empty": 0
+    },
+    "prior": {
+      "passed": 121,
+      "late": 61,
+      "calls": 2607,
+      "spent": 4898,
+      "recovered": 59,
+      "empty": 0
+    },
+    "counts": {
+      "passed": 133,
+      "late": 70,
+      "calls": 2591,
+      "spent": 4874,
+      "recovered": 62,
+      "empty": 0
+    }
+  }
+}

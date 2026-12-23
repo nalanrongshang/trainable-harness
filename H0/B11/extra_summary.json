@@ -1,0 +1,180 @@
+{
+  "large": {
+    "count": 8192,
+    "estimated": 1947.4488071048665,
+    "data": {
+      "single": {
+        "passed": 1780,
+        "calls": 25664,
+        "checks": 4568,
+        "spent": 47361,
+        "recovered": 1072,
+        "states": 0,
+        "ns": 317914600,
+        "conditions": [
+          547,
+          337,
+          406,
+          490
+        ],
+        "delta_pp": [
+          1.11083984375,
+          0.6713178098584174,
+          1.5503618776415826
+        ]
+      },
+      "budget": {
+        "passed": 1853,
+        "calls": 25974,
+        "checks": 4878,
+        "spent": 46984,
+        "recovered": 1135,
+        "states": 0,
+        "ns": 518256800,
+        "conditions": [
+          559,
+          372,
+          407,
+          515
+        ],
+        "delta_pp": [
+          0.2197265625,
+          -0.05520225337445872,
+          0.4946553783744587
+        ]
+      },
+      "exact": {
+        "passed": 1861,
+        "calls": 27430,
+        "checks": 4827,
+        "spent": 48877,
+        "recovered": 1221,
+        "states": 14131593,
+        "ns": 72346623100,
+        "conditions": [
+          557,
+          371,
+          413,
+          520
+        ],
+        "delta_pp": [
+          0.1220703125,
+          -0.13127217290808652,
+          0.3754127979080865
+        ]
+      },
+      "65001": {
+        "passed": 1871,
+        "calls": 26721,
+        "checks": 4888,
+        "spent": 47448,
+        "recovered": 1188,
+        "states": 0,
+        "ns": 7746016900,
+        "conditions": [
+          560,
+          374,
+          418,
+          519
+        ],
+        "delta_pp": [
+          0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "disk": {
+    "count": 384,
+    "estimated": 188.79453394235594,
+    "data": {
+      "single": {
+        "passed": 177,
+        "calls": 1475,
+        "checks": 264,
+        "spent": 2766,
+        "recovered": 101,
+        "states": 0,
+        "ns": 15361700,
+        "conditions": [
+          56,
+          34,
+          45,
+          42
+        ],
+        "delta_pp": [
+          7.552083333333333,
+          3.452530961537815,
+          11.65163570512885
+        ]
+      },
+      "budget": {
+        "passed": 198,
+        "calls": 1465,
+        "checks": 292,
+        "spent": 2657,
+        "recovered": 113,
+        "states": 0,
+        "ns": 35210600,
+        "conditions": [
+          62,
+          40,
+          50,
+          46
+        ],
+        "delta_pp": [
+          2.0833333333333335,
+          -0.0801031293843435,
+          4.2467697960510105
+        ]
+      },
+      "exact": {
+        "passed": 207,
+        "calls": 1609,
+        "checks": 298,
+        "spent": 2803,
+        "recovered": 131,
+        "states": 547149,
+        "ns": 2103289200,
+        "conditions": [
+          65,
+          42,
+          53,
+          47
+        ],
+        "delta_pp": [
+          -0.2604166666666667,
+          -1.9830534399550064,
+          1.462220106621673
+        ]
+      },
+      "65001": {
+        "passed": 206,
+        "calls": 1537,
+        "checks": 289,
+        "spent": 2694,
+        "recovered": 120,
+        "states": 0,
+        "ns": 508226400,
+        "conditions": [
+          65,
+          40,
+          54,
+          47
+        ],
+        "delta_pp": [
+          0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "hashes": {
+    "65001.json": "e126a407daff3f13ba6d25d7cbb77ea7b7cb482ca03921efaedbf3c58c48120c",
+    "65002.json": "da082d3abf5330de7a441d34f200509968c05c43e1ac6ef361f26eca87cddfd7",
+    "65003.json": "e5c5f4c50c9fa9d2fb1eea8bdf00afafcb0f00d91d5fed4250f2ee51c596f27d",
+    "65004.json": "a97ce5d820eeff0d4bb840e30917dcf91b2ab8c0b319ddc0b5078ae62b159293"
+  }
+}

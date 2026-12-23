@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harness Studio · 通用助手</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="general.css">
+<script defer src="studio.js"></script>
+<script defer src="general.js"></script>
+</head>
+<body class="general">
+<header>
+  <img src="mark.svg" alt=""><strong>Harness Studio</strong><i></i>
+  <div class="switch"><button id="generalTab">通用助手</button><button id="codeTab">编程工作台</button></div>
+  <button id="open" title="打开项目文件夹"><b data-icon="folder"></b><span id="project">打开项目</span><b data-icon="down"></b></button>
+  <span class="grow"></span>
+  <button id="settings"><b data-icon="cpu"></b><span id="modelName">模型设置</span><b data-icon="down"></b></button>
+  <span class="online"><em></em><span id="state">正在连接</span></span>
+  <button id="help" title="使用说明"><b data-icon="help"></b></button>
+</header>
+<div id="general">
+  <aside>
+    <button class="primary" id="newChat"><b data-icon="plus"></b>新对话</button>
+    <small>当前窗口</small>
+    <div id="threads"></div>
+    <button id="gpt"><b data-icon="spark"></b>供应商与模型</button>
+    <small id="connection">本机推理 · CPU</small>
+  </aside>
+  <section>
+    <div id="feed">
+      <div id="welcome">
+        <img src="mark.svg" alt="">
+        <h1>今天，想一起完成什么？</h1>
+        <p>查找带来源的答案，分析资料，或让助手直接处理项目。</p>
+        <div id="actions">
+          <button data-text="请比较以下材料的主要观点、证据和分歧，逐项注明来源。"><b data-icon="book"></b>对比资料<small>提炼共识与分歧</small></button>
+          <button data-text="请把下面的要点整理成一份结构清晰、语言简洁的汇报稿。"><b data-icon="write"></b>起草文稿<small>从要点到初稿</small></button>
+          <button data-mode="web" data-text="联网检索以下主题，优先查阅原始来源，列出结论和链接。"><b data-icon="spark"></b>联网搜索<small>查证信息与来源</small></button>
+          <button data-mode="project" data-text="检查当前项目，查找相关文件，修复失败的测试并重新验证。"><b data-icon="test"></b>项目任务<small>查找、修改与验证</small></button>
+        </div>
+      </div>
+      <div id="turns"></div>
+    </div>
+    <div id="generalBox">
+      <div id="attachments"></div>
+      <textarea id="question" rows="3" placeholder="输入问题，或将文件拖到这里…" maxlength="80000"></textarea>
+      <div class="row">
+        <input type="file" hidden multiple id="upload" accept=".pdf,.docx,.md,.txt,.csv,.tsv,.json,.log,.py">
+        <button id="attach"><b data-icon="plus"></b>添加资料</button>
+        <select id="toolMode" aria-label="工具模式">
+          <option value="auto">自动联网</option>
+          <option value="web">联网搜索</option>
+          <option value="project">项目任务</option>
+          <option value="plain">纯对话</option>
+        </select>
+        <button id="projectPick" hidden>选择项目</button>
+        <span class="grow"></span><small>Shift + Enter 换行</small>
+        <button id="submit" class="primary" title="发送"><b data-icon="send"></b></button>
+      </div>
+    </div>
+    <footer id="privacy"></footer>
+  </section>
+</div>
+<main>
+  <aside>
+    <nav><span>项目文件</span><span class="grow"></span><button id="create" title="新建文件"><b data-icon="plus"></b></button><button id="refresh" title="刷新项目"><b data-icon="refresh"></b></button></nav>
+    <div id="tree"></div>
+    <button id="undo" disabled><b data-icon="undo"></b>撤销上次修改</button>
+  </aside>
+  <section id="work">
+    <nav><button id="toggle" title="切换侧栏"><b data-icon="panel"></b></button>
+      <div id="tab"><b data-icon="code"></b><span id="filename"></span></div>
+      <span class="grow"></span><button id="copy" title="复制源代码"><b data-icon="copy"></b></button>
+      <button id="run"><b data-icon="run"></b>运行</button>
+    </nav>
+    <div id="source"></div>
+    <div id="console">
+      <nav><b data-icon="term"></b>运行输出<span id="outcome"></span><span class="grow"></span>
+        <button id="fix" hidden><b data-icon="spark"></b>修复报错</button>
+        <button id="test"><b data-icon="test"></b>运行测试</button>
+        <button id="collapse" title="展开或收起输出"><b data-icon="down"></b></button>
+      </nav>
+      <pre id="log">等待运行。可运行当前 Python 文件或项目单元测试。</pre>
+    </div>
+  </section>
+  <article>
+    <nav><b data-icon="spark"></b>编程助手<span class="grow"></span><button id="reset" title="新对话"><b data-icon="write"></b>新对话</button></nav>
+    <div id="chat">
+      <div id="intro">
+        <img src="mark.svg" alt="">
+        <h1>今天想改点什么？</h1>
+        <p>我可以帮你读懂代码、排查错误，或直接起草修改。所有改动都由你确认。</p>
+        <div id="suggestions"></div>
+      </div>
+      <div id="messages"></div>
+    </div>
+    <div id="composer">
+      <div id="target"></div>
+      <textarea id="prompt" rows="3" placeholder="描述任务或询问代码…" maxlength="4000" spellcheck="false"></textarea>
+      <div class="row"><div id="modes"><button id="edit" class="selected">修改</button><button id="ask">问答</button></div>
+      <span class="grow"></span><small>Enter 发送</small>
+      <button id="send" class="primary" title="发送任务"><b data-icon="send"></b></button></div>
+    </div>
+    <footer><b data-icon="cpu"></b><span id="codeProvider"></span><span class="grow"></span>B13 控制器</footer>
+  </article>
+</main>
+<dialog id="config">
+  <div class="row"><h2>供应商与模型</h2><span class="grow"></span><button id="cancelConfig" title="关闭">✕</button></div>
+  <div class="row" id="routes"><button id="bridge">CC Switch 转接</button><button id="direct">自定义接口</button></div>
+  <p id="hint"></p>
+  <div class="fields">
+    <label>名称<input id="providerName" maxlength="70"></label>
+    <label>请求协议<select id="protocol"><option value="responses">Responses</option><option value="chat">Chat Completions</option></select></label>
+  </div>
+  <label>API 请求地址<input id="base" autocomplete="off" placeholder="https://example.com/v1"></label>
+  <label id="keyLabel">API Key<input id="secret" type="password" autocomplete="off" spellcheck="false"></label>
+  <div class="row" id="modelBar"><strong>模型列表</strong><small id="count"></small><span class="grow"></span>
+    <button id="refreshCatalog">刷新列表</button><button id="manual">＋ 手动添加</button></div>
+  <div id="choices"></div>
+  <div class="fields detail">
+    <label>菜单显示名<input id="alias" maxlength="80"></label>
+    <label>实际请求模型<input id="model" maxlength="160" autocomplete="off"></label>
+    <label>上下文窗口<input id="window" type="number" min="0" placeholder="未指定" title="来自供应商的参考值"></label>
+    <label>思考等级<select id="effort"></select></label>
+  </div>
+  <small>上下文窗口为目录参考值。测试会发送简短请求，费用按供应商规则计算。</small>
+  <div id="feedback" role="status"></div>
+  <div class="row"><button id="offline">使用本地模型</button><span class="grow"></span><button id="connect" class="primary">测试并启用</button></div>
+</dialog>
+<dialog id="modal">
+  <form method="dialog">
+    <h2></h2>
+    <p></p>
+    <input id="newname" placeholder="例如 utils.py" autocomplete="off">
+    <div class="row"><span class="grow"></span><button value="cancel" formnovalidate>取消</button><button class="primary" value="ok">确认</button></div>
+  </form>
+</dialog>
+<div id="toast" hidden></div>
+</body>
+</html>

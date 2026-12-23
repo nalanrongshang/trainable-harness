@@ -1,0 +1,14 @@
+{
+  "device": "AMD Radeon RX 6750 GRE 10GB",
+  "source": "6f9c300fa333a41cbc9b6e3d323f9e1ea6b89a497d286dec0d734c0caaa47af1",
+  "torch": "2.4.1+cpu",
+  "backend": "DirectML",
+  "precision": "float32",
+  "generator": "cpu",
+  "evaluation": "cpu",
+  "batch": 8192,
+  "micro": 1024,
+  "steps": 4000,
+  "smoke": false,
+  "adapter": "25cf10f40e139cf4fc9bd3e760d7d3a4f247f263f700d63a7582d482df1f0043"
+}

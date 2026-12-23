@@ -1,0 +1,36 @@
+const {chromium}=require('playwright-core')
+const {spawn}=require('node:child_process')
+const {once}=require('node:events')
+const assert=require('node:assert/strict')
+async function check(){
+  const server=spawn('python',['-I','-X','utf8','studio.py','--server'],{stdio:['ignore','pipe','inherit']})
+  let browser
+  try{
+    const url=String((await once(server.stdout,'data'))[0]).trim()
+    browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true})
+    const page=await browser.newPage({viewport:{width:1366,height:840}})
+    page.setDefaultTimeout(60000)
+    page.on('pageerror',error=>console.error(error))
+    await page.goto(url)
+    await page.click('#settings')
+    await page.locator('#choices button').first().waitFor()
+    console.log(await page.locator('#count').innerText())
+    assert(await page.locator('#secret').isHidden())
+    await page.locator('#choices button[title="gpt-6.2-sol"]').click()
+    await page.screenshot({path:'switch.png'})
+    await page.click('#connect')
+    await page.locator('#config').waitFor({state:'hidden'})
+    await page.fill('#question','请只回答数字。17 加 24 等于多少？')
+    await page.click('#submit')
+    await page.locator('#turns details').waitFor()
+    const result=await page.locator('.answer').innerText()
+    console.log(await page.locator('#modelName').innerText(),result)
+    assert(result.includes('41'))
+    await page.click('#codeTab')
+    assert.equal(await page.locator('#codeProvider').innerText(),'GPT-6.2-Sol')
+  }finally{
+    if(browser)await browser.close()
+    server.kill()
+  }
+}
+check().catch(error=>{console.error(error);process.exitCode=1})

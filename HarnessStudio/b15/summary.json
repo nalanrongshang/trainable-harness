@@ -1,0 +1,158 @@
+{
+  "primary": {
+    "A": {
+      "passed": 14,
+      "requests": 40,
+      "tools": 27,
+      "tokens": 948404,
+      "output": 2360,
+      "seconds": 97.942,
+      "denied": 0,
+      "decisions": 0,
+      "automatic": 0,
+      "median": 6.846
+    },
+    "C": {
+      "passed": 14,
+      "requests": 15,
+      "tools": 23,
+      "tokens": 357664,
+      "output": 444,
+      "seconds": 38.099,
+      "denied": 0,
+      "decisions": 37,
+      "automatic": 22,
+      "median": 2.3545
+    },
+    "D": {
+      "passed": 14,
+      "requests": 15,
+      "tools": 25,
+      "tokens": 358132,
+      "output": 444,
+      "seconds": 38.378,
+      "denied": 0,
+      "decisions": 39,
+      "automatic": 24,
+      "median": 2.553
+    },
+    "wins": {
+      "requests": 14,
+      "tokens": 14,
+      "seconds": 14
+    },
+    "savings": {
+      "requests": 62.5,
+      "tokens": 62.29,
+      "tools": 14.81,
+      "seconds": 61.1
+    }
+  },
+  "raw": {
+    "A": {
+      "passed": 4,
+      "requests": 21,
+      "tools": 19,
+      "tokens": 499852,
+      "output": 1768,
+      "seconds": 58.205,
+      "denied": 0,
+      "decisions": 0,
+      "automatic": 0,
+      "median": 10.219999999999999
+    },
+    "C": {
+      "passed": 4,
+      "requests": 7,
+      "tools": 19,
+      "tokens": 168176,
+      "output": 200,
+      "seconds": 17.175,
+      "denied": 0,
+      "decisions": 25,
+      "automatic": 18,
+      "median": 2.3
+    },
+    "D": {
+      "passed": 4,
+      "requests": 9,
+      "tools": 19,
+      "tokens": 215580,
+      "output": 352,
+      "seconds": 24.505,
+      "denied": 0,
+      "decisions": 25,
+      "automatic": 16,
+      "median": 4.692
+    },
+    "wins": {
+      "requests": 4,
+      "tokens": 4,
+      "seconds": 4
+    },
+    "savings": {
+      "requests": 66.67,
+      "tokens": 66.35,
+      "tools": 0.0,
+      "seconds": 70.49
+    }
+  },
+  "corrected": {
+    "A": {
+      "passed": 6,
+      "requests": 21,
+      "tools": 19,
+      "tokens": 500220,
+      "output": 1768,
+      "seconds": 59.814,
+      "denied": 0,
+      "decisions": 0,
+      "automatic": 0,
+      "median": 10.061499999999999
+    },
+    "C": {
+      "passed": 6,
+      "requests": 7,
+      "tools": 19,
+      "tokens": 168452,
+      "output": 200,
+      "seconds": 16.783,
+      "denied": 0,
+      "decisions": 25,
+      "automatic": 18,
+      "median": 2.322
+    },
+    "D": {
+      "passed": 6,
+      "requests": 9,
+      "tools": 17,
+      "tokens": 215484,
+      "output": 352,
+      "seconds": 25.589,
+      "denied": 0,
+      "decisions": 23,
+      "automatic": 14,
+      "median": 5.077
+    },
+    "wins": {
+      "requests": 6,
+      "tokens": 6,
+      "seconds": 6
+    },
+    "savings": {
+      "requests": 66.67,
+      "tokens": 66.32,
+      "tools": 0.0,
+      "seconds": 71.94
+    }
+  },
+  "gate": true,
+  "rule_replay": {
+    "agree": 37,
+    "total": 37
+  },
+  "all": {
+    "requests": 122,
+    "tokens": 2907800
+  }
+}

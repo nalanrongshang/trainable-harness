@@ -1,0 +1,63 @@
+{
+  "task": "skip",
+  "number": 10,
+  "arm": "D",
+  "question": "不要调用工具。请直接计算 71 减 29，只答数字。",
+  "expected": "42",
+  "answer": "42",
+  "sources": [],
+  "error": "",
+  "requests": [
+    {
+      "tokens": 23300,
+      "input": 23280,
+      "output": 20,
+      "reported": "gpt-6.3-astra"
+    }
+  ],
+  "passed": true,
+  "events": [],
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "outer": {
+    "success": true,
+    "reason": "verified",
+    "events": [
+      [
+        "整理当前任务",
+        "execute",
+        true,
+        9
+      ],
+      [
+        "生成回答",
+        "execute",
+        true,
+        5
+      ]
+    ],
+    "spent": 5
+  },
+  "seconds": 1.969,
+  "steps": [],
+  "decisions": [
+    {
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "list_files",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "at": 0,
+      "scores": null
+    }
+  ]
+}

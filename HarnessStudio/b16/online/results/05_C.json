@@ -1,0 +1,111 @@
+{
+  "case": 5,
+  "arm": "C",
+  "family": "branch",
+  "question": "先读取 dispatch.md，若有 active 就顺着它取 value，否则用其中的 value。最后减掉 tax.txt 的 tax。只答整数。",
+  "expected": "1373",
+  "requests": [
+    {
+      "tokens": 23800,
+      "input": 23776,
+      "output": 24,
+      "reported": "gpt-6.3-astra",
+      "cached": 0
+    }
+  ],
+  "answer": "1373",
+  "error": "",
+  "model": "gpt-6.3-astra",
+  "effort": "low",
+  "seconds": 2.721,
+  "steps": [
+    {
+      "name": "read_file",
+      "target": "dispatch.md",
+      "result": {
+        "content": "value=1391",
+        "truncated": false,
+        "summary": "读取 10 字符"
+      },
+      "origin": "policy"
+    },
+    {
+      "name": "read_file",
+      "target": "tax.txt",
+      "result": {
+        "content": "tax=18",
+        "truncated": false,
+        "summary": "读取 6 字符"
+      },
+      "origin": "policy"
+    }
+  ],
+  "violations": [],
+  "changed": [],
+  "decisions": [
+    {
+      "at": 0,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "dispatch.md"
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "dispatch.md"
+      ],
+      "scores": [
+        1.6799511971114662e-05,
+        0.999315563726265,
+        0.0006676367617638779
+      ]
+    },
+    {
+      "at": 1,
+      "options": [
+        [
+          "yield",
+          ""
+        ],
+        [
+          "read_file",
+          "tax.txt"
+        ]
+      ],
+      "picked": [
+        "read_file",
+        "tax.txt"
+      ],
+      "scores": [
+        0.0004500381930804987,
+        0.9995499618069196
+      ]
+    },
+    {
+      "at": 2,
+      "options": [
+        [
+          "yield",
+          ""
+        ]
+      ],
+      "picked": [
+        "yield",
+        ""
+      ],
+      "scores": [
+        1.0
+      ]
+    }
+  ],
+  "passed": true
+}
